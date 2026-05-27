@@ -26,7 +26,7 @@ Thumbs.db
 
 # 不需要上传的大数据文件
 data/Wiki/Raw/
-data/processed/attributes/
+data/processed/
 
 # 测试文件
 crawler_output/
