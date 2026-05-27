@@ -1,0 +1,27 @@
+{
+  "main": {
+    "id": "140718108145584",
+    "type": "split",
+    "children": [
+      {
+        "id": "2923469101392",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2923472628320",
+            "type": "graph",
+            "state": {
+              "type": "local"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal"
+  },
+  "active": "2923469101392",
+  "lastOpenFiles": [
+    "index.md"
+  ],
+  "pinned": []
+}

@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "2165a84b8b9c69e7",
+    "type": "split",
+    "children": [
+      {
+        "id": "9f635839c604fcab",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e402938c4d521f76",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Wiki/entity/技能/泡沫.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "泡沫"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b7726167d47e180a",
+    "type": "split",
+    "children": [
+      {
+        "id": "bad8333b2dbf7eb1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4fee9a4f7bd97553",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "95f333b052cba6bd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "758eea89e6fcffeb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1f6d9206923bbc19",
+    "type": "split",
+    "children": [
+      {
+        "id": "e3b48c18dbdc1f84",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "96d57ba858c7141f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Wiki/entity/精灵/圣羽翼王.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "圣羽翼王 的反向链接列表"
+            }
+          },
+          {
+            "id": "45c0e5d5bfc88b47",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Wiki/entity/精灵/圣羽翼王.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "圣羽翼王 的出链列表"
+            }
+          },
+          {
+            "id": "8602e644516fd99b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "b1036ea26ae8d660",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "80b5647e18bb0c1f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Wiki/entity/精灵/圣羽翼王.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "圣羽翼王 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "bases:新建数据库": false,
+      "command-palette:打开命令面板": false
+    }
+  },
+  "active": "e402938c4d521f76",
+  "lastOpenFiles": [
+    "processed/dungeons_all.json",
+    "Wiki/entity/精灵/皇家狮鹫.md",
+    "Wiki/concept/属性/翼.md",
+    "Wiki/entity/精灵/圣羽翼王.md",
+    "Wiki/concept/道具子分类/充值返利.md",
+    "Wiki/entity/道具/学院月度补给.md",
+    "Wiki/entity/道具/闪耀契约礼券.md",
+    "Wiki/concept/属性.md",
+    "processed/type_matrix.json",
+    "processed/type_relations.json",
+    "Wiki/Raw/rocokingdomworld_script_4.js",
+    "Wiki/Raw/rocokingdomworld_script_3.js",
+    "Wiki/Raw/rocokingdomworld_script_2.js",
+    "Wiki/Raw/rocokingdomworld_script_0.js",
+    "processed/rocokingdomworld_types_full.json",
+    "Wiki/Raw/rocokingdomworld_region_11.html",
+    "Wiki/Raw/rocokingdomworld_region_10.html",
+    "Wiki/Raw/rocokingdomworld_region_9.html",
+    "Wiki/Raw/rocokingdomworld_types.png",
+    "Wiki/concept/道具分类/材料.md",
+    "Wiki/concept/道具分类/咕噜球.md",
+    "Wiki/concept/道具分类/重要.md",
+    "Wiki/concept/道具分类/任务.md",
+    "Wiki/concept/技能类型/防御.md",
+    "Wiki/concept/技能类型/魔攻.md",
+    "Wiki/concept/技能类型/状态.md",
+    "Wiki/concept/技能类型/物攻.md",
+    "Wiki/concept/精灵阶段/最终形态.md",
+    "Wiki/concept/精灵阶段/Ⅲ阶.md",
+    "Wiki/concept/精灵阶段/Ⅱ阶.md",
+    "Wiki/concept/精灵阶段/Ⅰ阶.md",
+    "Wiki/concept/属性/毒.md",
+    "Wiki/concept/属性/萌.md",
+    "Wiki/concept/属性/龙.md",
+    "Wiki/concept/属性/虫.md",
+    "Wiki/concept/属性/草.md",
+    "Wiki/concept/属性/水.md"
+  ]
+}

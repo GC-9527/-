@@ -1,0 +1,7147 @@
+{
+  "attribute": "幻",
+  "count": 11,
+  "pokemon": [
+    {
+      "name": "粉星仔",
+      "url": "https://wiki.biligame.com/rocom/%E7%B2%89%E6%98%9F%E4%BB%94",
+      "attribute": "幻",
+      "stats": {
+        "生命": "80",
+        "速度": "92",
+        "物攻": "63",
+        "物防": "58",
+        "魔攻": "119",
+        "魔防": "102"
+      },
+      "trait": "双向光速",
+      "trait_desc": "在场时，所有回合结束时触发，触发次数+1。",
+      "evolution": "",
+      "stage": "Ⅰ阶",
+      "description": "习性和语言都与目前所知的任何精灵种族不同，身体轻盈，皮肤柔软但极其有韧性。研究学者偶然拾取到它星星飘下的碎屑，密度极高但质量非常轻，研究发现其材质也不属于卡罗西亚大陆的任何一种已知材质。",
+      "height": "0.39~0.5",
+      "bloodline_skill": "休息回复,贪婪,升龙咆哮,麻痹,化劲,引燃,勾魂,徒长,霜降,假寐,虹光冲击,啮合传递,甜心续航,念力膨胀,泥浆铠甲,毒孢子,蓄水,羽化加速",
+      "base_form": "粉星仔",
+      "skills": [
+        {
+          "name": "拍击",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星轨裂变",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "大爆炸",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "魔法增效",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦自己获得魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "坍缩",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若击败敌方，自己获得魔攻+70%。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超维投射",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得4层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "贪婪",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得100%吸血。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "麻痹",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方先手-1，应对防御：额外使敌方获得双攻-70%。",
+          "attribute": "电"
+        },
+        {
+          "name": "化劲",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得全技能威力+40。",
+          "attribute": "武"
+        },
+        {
+          "name": "引燃",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得10层灼烧。",
+          "attribute": "火"
+        },
+        {
+          "name": "勾魂",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦偷取敌方3能量。",
+          "attribute": "幽"
+        },
+        {
+          "name": "徒长",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复10能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "霜降",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得4层冻结。",
+          "attribute": "冰"
+        },
+        {
+          "name": "假寐",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复2能量，己方队伍获得1次奉献：能耗-2。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "啮合传递",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得速度+30，本技能位于1号或3号位时额外获得物攻+80%，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "甜心续航",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦自己和敌方获得萌化：回复40%生命。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "泥浆铠甲",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得物攻和物防+60%，应对防御：额外使自己的增益翻倍。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒孢子",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦敌方获得5层中毒。",
+          "attribute": "毒"
+        },
+        {
+          "name": "蓄水",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下次使用的技能能耗-6。",
+          "attribute": "水"
+        },
+        {
+          "name": "羽化加速",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得全技能威力+20，迅捷。",
+          "attribute": "翼"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "吓退",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：敌方脱离。",
+          "attribute": "普通"
+        },
+        {
+          "name": "嗜痛",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：期间自己每次受到伤害，获得双攻+40%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "操控",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方本回合使用的技能能耗+7，持续3回合。",
+          "attribute": "普通"
+        },
+        {
+          "name": "晒太阳",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦驱散敌方所有增益。",
+          "attribute": "普通"
+        },
+        {
+          "name": "流火",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "火"
+        },
+        {
+          "name": "炎打",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成高额魔法伤害，自己获得物防-40%。",
+          "attribute": "火"
+        },
+        {
+          "name": "热身",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下一次攻击时，技能威力翻倍，应对防御：改为威力变为4倍。",
+          "attribute": "火"
+        },
+        {
+          "name": "精神扰乱",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦敌方获得全技能能耗+1，应对防御：改为能耗+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "拍击",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星轨裂变",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "大爆炸",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "魔法增效",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦自己获得魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "坍缩",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若击败敌方，自己获得魔攻+70%。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超维投射",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得4层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "贪婪",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得100%吸血。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "麻痹",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方先手-1，应对防御：额外使敌方获得双攻-70%。",
+          "attribute": "电"
+        },
+        {
+          "name": "化劲",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得全技能威力+40。",
+          "attribute": "武"
+        },
+        {
+          "name": "引燃",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得10层灼烧。",
+          "attribute": "火"
+        },
+        {
+          "name": "勾魂",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦偷取敌方3能量。",
+          "attribute": "幽"
+        },
+        {
+          "name": "徒长",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复10能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "霜降",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得4层冻结。",
+          "attribute": "冰"
+        },
+        {
+          "name": "假寐",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复2能量，己方队伍获得1次奉献：能耗-2。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "啮合传递",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得速度+30，本技能位于1号或3号位时额外获得物攻+80%，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "甜心续航",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦自己和敌方获得萌化：回复40%生命。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "泥浆铠甲",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得物攻和物防+60%，应对防御：额外使自己的增益翻倍。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒孢子",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦敌方获得5层中毒。",
+          "attribute": "毒"
+        },
+        {
+          "name": "蓄水",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下次使用的技能能耗-6。",
+          "attribute": "水"
+        },
+        {
+          "name": "羽化加速",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得全技能威力+20，迅捷。",
+          "attribute": "翼"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "吓退",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：敌方脱离。",
+          "attribute": "普通"
+        },
+        {
+          "name": "嗜痛",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：期间自己每次受到伤害，获得双攻+40%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "操控",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方本回合使用的技能能耗+7，持续3回合。",
+          "attribute": "普通"
+        },
+        {
+          "name": "晒太阳",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦驱散敌方所有增益。",
+          "attribute": "普通"
+        },
+        {
+          "name": "流火",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "火"
+        },
+        {
+          "name": "炎打",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成高额魔法伤害，自己获得物防-40%。",
+          "attribute": "火"
+        },
+        {
+          "name": "热身",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下一次攻击时，技能威力翻倍，应对防御：改为威力变为4倍。",
+          "attribute": "火"
+        },
+        {
+          "name": "精神扰乱",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦敌方获得全技能能耗+1，应对防御：改为能耗+3。",
+          "attribute": "普通"
+        }
+      ]
+    },
+    {
+      "name": "粉耳星兔",
+      "url": "https://wiki.biligame.com/rocom/%E7%B2%89%E8%80%B3%E6%98%9F%E5%85%94",
+      "attribute": "幻",
+      "stats": {
+        "生命": "100",
+        "速度": "115",
+        "物攻": "79",
+        "物防": "73",
+        "魔攻": "148",
+        "魔防": "127"
+      },
+      "trait": "双向光速",
+      "trait_desc": "在场时，所有回合结束时触发，触发次数+1。",
+      "evolution": "",
+      "stage": "Ⅲ阶",
+      "description": "踏着流星而来的信使，在洛克族里传闻对着它们说话有概率可以梦想成真。它们总是很着急，在夜幕下如同一道道银针般穿行，谁让这世间的许愿总是太多、太多了呢。",
+      "height": "0.55~0.75",
+      "bloodline_skill": "休息回复,贪婪,升龙咆哮,麻痹,化劲,引燃,勾魂,徒长,霜降,假寐,虹光冲击,啮合传递,甜心续航,念力膨胀,泥浆铠甲,毒孢子,蓄水,羽化加速",
+      "base_form": "粉星仔",
+      "skills": [
+        {
+          "name": "拍击",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星轨裂变",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "大爆炸",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "魔法增效",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦自己获得魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "坍缩",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若击败敌方，自己获得魔攻+70%。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超维投射",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得4层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超新星馈赠",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记，每使用1次，赋予的星陨印记层数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "音爆",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "伺机而动",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下一次攻击时，技能威力+70。",
+          "attribute": "普通"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "贪婪",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得100%吸血。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "麻痹",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方先手-1，应对防御：额外使敌方获得双攻-70%。",
+          "attribute": "电"
+        },
+        {
+          "name": "化劲",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得全技能威力+40。",
+          "attribute": "武"
+        },
+        {
+          "name": "引燃",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得10层灼烧。",
+          "attribute": "火"
+        },
+        {
+          "name": "勾魂",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦偷取敌方3能量。",
+          "attribute": "幽"
+        },
+        {
+          "name": "徒长",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复10能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "霜降",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得4层冻结。",
+          "attribute": "冰"
+        },
+        {
+          "name": "假寐",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复2能量，己方队伍获得1次奉献：能耗-2。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "啮合传递",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得速度+30，本技能位于1号或3号位时额外获得物攻+80%，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "甜心续航",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦自己和敌方获得萌化：回复40%生命。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "泥浆铠甲",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得物攻和物防+60%，应对防御：额外使自己的增益翻倍。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒孢子",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦敌方获得5层中毒。",
+          "attribute": "毒"
+        },
+        {
+          "name": "蓄水",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下次使用的技能能耗-6。",
+          "attribute": "水"
+        },
+        {
+          "name": "羽化加速",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得全技能威力+20，迅捷。",
+          "attribute": "翼"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "吓退",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：敌方脱离。",
+          "attribute": "普通"
+        },
+        {
+          "name": "嗜痛",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：期间自己每次受到伤害，获得双攻+40%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "孢子",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦敌方获得1层寄生。",
+          "attribute": "草"
+        },
+        {
+          "name": "快速移动",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得速度+80，应对防御：改为速度+160。",
+          "attribute": "普通"
+        },
+        {
+          "name": "操控",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方本回合使用的技能能耗+7，持续3回合。",
+          "attribute": "普通"
+        },
+        {
+          "name": "晒太阳",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦驱散敌方所有增益。",
+          "attribute": "普通"
+        },
+        {
+          "name": "水波术",
+          "damage": "6",
+          "type": "魔攻",
+          "description": "✦造成魔伤，回合结束时，本技能威力永久+20。",
+          "attribute": "水"
+        },
+        {
+          "name": "流火",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "火"
+        },
+        {
+          "name": "炎打",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成高额魔法伤害，自己获得物防-40%。",
+          "attribute": "火"
+        },
+        {
+          "name": "热身",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下一次攻击时，技能威力翻倍，应对防御：改为威力变为4倍。",
+          "attribute": "火"
+        },
+        {
+          "name": "精神扰乱",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦敌方获得全技能能耗+1，应对防御：改为能耗+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "腐蚀酸液",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，敌方获得2层中毒。",
+          "attribute": "毒"
+        },
+        {
+          "name": "拍击",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星轨裂变",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "大爆炸",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "魔法增效",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦自己获得魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "坍缩",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若击败敌方，自己获得魔攻+70%。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超维投射",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得4层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超新星馈赠",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记，每使用1次，赋予的星陨印记层数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "音爆",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "伺机而动",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下一次攻击时，技能威力+70。",
+          "attribute": "普通"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "贪婪",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得100%吸血。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "麻痹",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方先手-1，应对防御：额外使敌方获得双攻-70%。",
+          "attribute": "电"
+        },
+        {
+          "name": "化劲",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得全技能威力+40。",
+          "attribute": "武"
+        },
+        {
+          "name": "引燃",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得10层灼烧。",
+          "attribute": "火"
+        },
+        {
+          "name": "勾魂",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦偷取敌方3能量。",
+          "attribute": "幽"
+        },
+        {
+          "name": "徒长",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复10能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "霜降",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得4层冻结。",
+          "attribute": "冰"
+        },
+        {
+          "name": "假寐",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复2能量，己方队伍获得1次奉献：能耗-2。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "啮合传递",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得速度+30，本技能位于1号或3号位时额外获得物攻+80%，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "甜心续航",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦自己和敌方获得萌化：回复40%生命。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "泥浆铠甲",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得物攻和物防+60%，应对防御：额外使自己的增益翻倍。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒孢子",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦敌方获得5层中毒。",
+          "attribute": "毒"
+        },
+        {
+          "name": "蓄水",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下次使用的技能能耗-6。",
+          "attribute": "水"
+        },
+        {
+          "name": "羽化加速",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得全技能威力+20，迅捷。",
+          "attribute": "翼"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "吓退",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：敌方脱离。",
+          "attribute": "普通"
+        },
+        {
+          "name": "嗜痛",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：期间自己每次受到伤害，获得双攻+40%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "孢子",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦敌方获得1层寄生。",
+          "attribute": "草"
+        },
+        {
+          "name": "快速移动",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得速度+80，应对防御：改为速度+160。",
+          "attribute": "普通"
+        },
+        {
+          "name": "操控",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方本回合使用的技能能耗+7，持续3回合。",
+          "attribute": "普通"
+        },
+        {
+          "name": "晒太阳",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦驱散敌方所有增益。",
+          "attribute": "普通"
+        },
+        {
+          "name": "水波术",
+          "damage": "6",
+          "type": "魔攻",
+          "description": "✦造成魔伤，回合结束时，本技能威力永久+20。",
+          "attribute": "水"
+        },
+        {
+          "name": "流火",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "火"
+        },
+        {
+          "name": "炎打",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成高额魔法伤害，自己获得物防-40%。",
+          "attribute": "火"
+        },
+        {
+          "name": "热身",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下一次攻击时，技能威力翻倍，应对防御：改为威力变为4倍。",
+          "attribute": "火"
+        },
+        {
+          "name": "精神扰乱",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦敌方获得全技能能耗+1，应对防御：改为能耗+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "腐蚀酸液",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，敌方获得2层中毒。",
+          "attribute": "毒"
+        }
+      ]
+    },
+    {
+      "name": "落陨星兔",
+      "url": "https://wiki.biligame.com/rocom/%E8%90%BD%E9%99%A8%E6%98%9F%E5%85%94",
+      "attribute": "幻",
+      "stats": {
+        "生命": "93",
+        "速度": "130",
+        "物攻": "61",
+        "物防": "87",
+        "魔攻": "125",
+        "魔防": "141"
+      },
+      "trait": "陨落",
+      "trait_desc": "在场时，双方回合结束时触发的效果，触发次数-1。",
+      "evolution": "幽系血脉",
+      "stage": "Ⅱ阶",
+      "description": "“能够在流星上倾听许愿的家伙，总会被认为是善良的吧？嘻嘻，它们可从来没说过会以什么方式实现哦！扭曲的实现也是实现。不愿以他人的理想为自己一生的追求，却也无法逃脱命运的桎梏。那么来吧，向它们许愿吧！”",
+      "height": "0.55~0.75",
+      "bloodline_skill": "休息回复,贪婪,升龙咆哮,麻痹,化劲,引燃,灵媒,徒长,霜降,假寐,虹光冲击,啮合传递,甜心续航,念力膨胀,泥浆铠甲,毒孢子,蓄水,风矢",
+      "base_form": "粉星仔",
+      "skills": [
+        {
+          "name": "拍击",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星轨裂变",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "大爆炸",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "魔法增效",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦自己获得魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "坍缩",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若击败敌方，自己获得魔攻+70%。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超维投射",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得4层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "恐吓",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "嘲弄",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得魔攻+90%，若敌方本回合更换精灵，自己获得速度+70。",
+          "attribute": "幽"
+        },
+        {
+          "name": "灵光",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击，若敌方本回合更换精灵，本次技能连击数翻倍。",
+          "attribute": "幽"
+        },
+        {
+          "name": "恶作剧",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方失去3能量，应对防御：改为敌方失去6能量。",
+          "attribute": "幽"
+        },
+        {
+          "name": "降灵",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得1层降灵印记。",
+          "attribute": "幽"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "贪婪",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得100%吸血。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "麻痹",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方先手-1，应对防御：额外使敌方获得双攻-70%。",
+          "attribute": "电"
+        },
+        {
+          "name": "化劲",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得全技能威力+40。",
+          "attribute": "武"
+        },
+        {
+          "name": "引燃",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得10层灼烧。",
+          "attribute": "火"
+        },
+        {
+          "name": "灵媒",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "徒长",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复10能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "霜降",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得4层冻结。",
+          "attribute": "冰"
+        },
+        {
+          "name": "假寐",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复2能量，己方队伍获得1次奉献：能耗-2。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "啮合传递",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得速度+30，本技能位于1号或3号位时额外获得物攻+80%，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "甜心续航",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦自己和敌方获得萌化：回复40%生命。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "泥浆铠甲",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得物攻和物防+60%，应对防御：额外使自己的增益翻倍。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒孢子",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦敌方获得5层中毒。",
+          "attribute": "毒"
+        },
+        {
+          "name": "蓄水",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下次使用的技能能耗-6。",
+          "attribute": "水"
+        },
+        {
+          "name": "风矢",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "伺机而动",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下一次攻击时，技能威力+70。",
+          "attribute": "普通"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "吓退",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：敌方脱离。",
+          "attribute": "普通"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "快速移动",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得速度+80，应对防御：改为速度+160。",
+          "attribute": "普通"
+        },
+        {
+          "name": "操控",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方本回合使用的技能能耗+7，持续3回合。",
+          "attribute": "普通"
+        },
+        {
+          "name": "晒太阳",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦驱散敌方所有增益。",
+          "attribute": "普通"
+        },
+        {
+          "name": "有效预防",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤50%，应对攻击：下一次行动获得先手+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "流火",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "火"
+        },
+        {
+          "name": "炎打",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成高额魔法伤害，自己获得物防-40%。",
+          "attribute": "火"
+        },
+        {
+          "name": "热身",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下一次攻击时，技能威力翻倍，应对防御：改为威力变为4倍。",
+          "attribute": "火"
+        },
+        {
+          "name": "精神扰乱",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦敌方获得全技能能耗+1，应对防御：改为能耗+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "虚化",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己获得魔防+70%。",
+          "attribute": "幽"
+        },
+        {
+          "name": "拍击",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星轨裂变",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "大爆炸",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "魔法增效",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦自己获得魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "坍缩",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若击败敌方，自己获得魔攻+70%。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超维投射",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得4层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "恐吓",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "嘲弄",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得魔攻+90%，若敌方本回合更换精灵，自己获得速度+70。",
+          "attribute": "幽"
+        },
+        {
+          "name": "灵光",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击，若敌方本回合更换精灵，本次技能连击数翻倍。",
+          "attribute": "幽"
+        },
+        {
+          "name": "恶作剧",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方失去3能量，应对防御：改为敌方失去6能量。",
+          "attribute": "幽"
+        },
+        {
+          "name": "降灵",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得1层降灵印记。",
+          "attribute": "幽"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "贪婪",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得100%吸血。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "麻痹",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方先手-1，应对防御：额外使敌方获得双攻-70%。",
+          "attribute": "电"
+        },
+        {
+          "name": "化劲",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得全技能威力+40。",
+          "attribute": "武"
+        },
+        {
+          "name": "引燃",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得10层灼烧。",
+          "attribute": "火"
+        },
+        {
+          "name": "灵媒",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "徒长",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复10能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "霜降",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得4层冻结。",
+          "attribute": "冰"
+        },
+        {
+          "name": "假寐",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复2能量，己方队伍获得1次奉献：能耗-2。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "啮合传递",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得速度+30，本技能位于1号或3号位时额外获得物攻+80%，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "甜心续航",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦自己和敌方获得萌化：回复40%生命。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "泥浆铠甲",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得物攻和物防+60%，应对防御：额外使自己的增益翻倍。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒孢子",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦敌方获得5层中毒。",
+          "attribute": "毒"
+        },
+        {
+          "name": "蓄水",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下次使用的技能能耗-6。",
+          "attribute": "水"
+        },
+        {
+          "name": "风矢",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "伺机而动",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下一次攻击时，技能威力+70。",
+          "attribute": "普通"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "吓退",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：敌方脱离。",
+          "attribute": "普通"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "快速移动",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得速度+80，应对防御：改为速度+160。",
+          "attribute": "普通"
+        },
+        {
+          "name": "操控",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方本回合使用的技能能耗+7，持续3回合。",
+          "attribute": "普通"
+        },
+        {
+          "name": "晒太阳",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦驱散敌方所有增益。",
+          "attribute": "普通"
+        },
+        {
+          "name": "有效预防",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤50%，应对攻击：下一次行动获得先手+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "流火",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "火"
+        },
+        {
+          "name": "炎打",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成高额魔法伤害，自己获得物防-40%。",
+          "attribute": "火"
+        },
+        {
+          "name": "热身",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦下一次攻击时，技能威力翻倍，应对防御：改为威力变为4倍。",
+          "attribute": "火"
+        },
+        {
+          "name": "精神扰乱",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦敌方获得全技能能耗+1，应对防御：改为能耗+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "虚化",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己获得魔防+70%。",
+          "attribute": "幽"
+        }
+      ]
+    },
+    {
+      "name": "布瓜蝌",
+      "url": "https://wiki.biligame.com/rocom/%E5%B8%83%E7%93%9C%E8%9D%8C",
+      "attribute": "幻",
+      "stats": {
+        "生命": "91",
+        "速度": "96",
+        "物攻": "84",
+        "物防": "81",
+        "魔攻": "35",
+        "魔防": "55"
+      },
+      "trait": "张弛有度",
+      "trait_desc": "周末时自己获得双攻+40%，其他时间获得双防+40%。",
+      "evolution": "",
+      "stage": "Ⅰ阶",
+      "description": "",
+      "height": "0.32~0.51",
+      "bloodline_skill": "星星撞击,黑手,升龙咆哮,磁干扰,贯手,火爪,灵媒,荆棘爪,冷风,尾后针,虹光冲击,离子震荡,魅惑,念力膨胀,跺地,毒沼,肥皂泡,风矢",
+      "base_form": "布瓜蝌",
+      "skills": [
+        {
+          "name": "粒子对撞",
+          "damage": "0",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "力量增效",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得物攻+100%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "偷师",
+          "damage": "0",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复1能量。",
+          "attribute": "幻"
+        },
+        {
+          "name": "许愿星",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "空间压迫",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，敌方获得1层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星轨裂变",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超新星馈赠",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记，每使用1次，赋予的星陨印记层数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "偷袭",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，应对状态：本次技能威力变为3倍。",
+          "attribute": "普通"
+        },
+        {
+          "name": "双星",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "乘胜追击",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物伤，1连击，每次使用后，本技能连击数永久+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星星撞击",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "黑手",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，2连击。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "磁干扰",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "电"
+        },
+        {
+          "name": "贯手",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "武"
+        },
+        {
+          "name": "火爪",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "火"
+        },
+        {
+          "name": "灵媒",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "荆棘爪",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        },
+        {
+          "name": "冷风",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "冰"
+        },
+        {
+          "name": "尾后针",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "跺地",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "肥皂泡",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "风矢",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "乘风",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得速度+120。",
+          "attribute": "翼"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "取念",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成敌方任意精灵的技能，且该技能能耗-2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "地刺",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，应对状态：额外打断被应对技能。",
+          "attribute": "地"
+        },
+        {
+          "name": "复写",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成自己未携带的技能，且该技能能耗-2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "快速移动",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得速度+80，应对防御：改为速度+160。",
+          "attribute": "普通"
+        },
+        {
+          "name": "扇风",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，若先于敌方攻击，本次技能威力+50%。",
+          "attribute": "翼"
+        },
+        {
+          "name": "漫反射",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦每种系别中的至多1个技能，威力+35。",
+          "attribute": "光"
+        },
+        {
+          "name": "石肤术",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦自己获得物防+160%和魔防-60%。",
+          "attribute": "地"
+        },
+        {
+          "name": "震击",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成伤害，敌方获得连击数-3。",
+          "attribute": "地"
+        },
+        {
+          "name": "鸣沙陷阱",
+          "damage": "4",
+          "type": "物攻",
+          "description": "✦造成物伤，物防比敌方越高，本次技能威力越高。",
+          "attribute": "地"
+        },
+        {
+          "name": "龙卷风",
+          "damage": "5",
+          "type": "物攻",
+          "description": "✦造成物伤，迅捷，应对状态：本次技能威力变为1.5倍。",
+          "attribute": "翼"
+        },
+        {
+          "name": "粒子对撞",
+          "damage": "0",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "力量增效",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得物攻+100%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "偷师",
+          "damage": "0",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复1能量。",
+          "attribute": "幻"
+        },
+        {
+          "name": "许愿星",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "空间压迫",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，敌方获得1层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星轨裂变",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超新星馈赠",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记，每使用1次，赋予的星陨印记层数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "偷袭",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，应对状态：本次技能威力变为3倍。",
+          "attribute": "普通"
+        },
+        {
+          "name": "双星",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "乘胜追击",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物伤，1连击，每次使用后，本技能连击数永久+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星星撞击",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "黑手",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，2连击。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "磁干扰",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "电"
+        },
+        {
+          "name": "贯手",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "武"
+        },
+        {
+          "name": "火爪",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "火"
+        },
+        {
+          "name": "灵媒",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "荆棘爪",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        },
+        {
+          "name": "冷风",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "冰"
+        },
+        {
+          "name": "尾后针",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "跺地",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "肥皂泡",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "风矢",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "乘风",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得速度+120。",
+          "attribute": "翼"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "取念",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成敌方任意精灵的技能，且该技能能耗-2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "地刺",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，应对状态：额外打断被应对技能。",
+          "attribute": "地"
+        },
+        {
+          "name": "复写",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成自己未携带的技能，且该技能能耗-2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "快速移动",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得速度+80，应对防御：改为速度+160。",
+          "attribute": "普通"
+        },
+        {
+          "name": "扇风",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，若先于敌方攻击，本次技能威力+50%。",
+          "attribute": "翼"
+        },
+        {
+          "name": "漫反射",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦每种系别中的至多1个技能，威力+35。",
+          "attribute": "光"
+        },
+        {
+          "name": "石肤术",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦自己获得物防+160%和魔防-60%。",
+          "attribute": "地"
+        },
+        {
+          "name": "震击",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成伤害，敌方获得连击数-3。",
+          "attribute": "地"
+        },
+        {
+          "name": "鸣沙陷阱",
+          "damage": "4",
+          "type": "物攻",
+          "description": "✦造成物伤，物防比敌方越高，本次技能威力越高。",
+          "attribute": "地"
+        },
+        {
+          "name": "龙卷风",
+          "damage": "5",
+          "type": "物攻",
+          "description": "✦造成物伤，迅捷，应对状态：本次技能威力变为1.5倍。",
+          "attribute": "翼"
+        }
+      ]
+    },
+    {
+      "name": "上岸蛙",
+      "url": "https://wiki.biligame.com/rocom/%E4%B8%8A%E5%B2%B8%E8%9B%99",
+      "attribute": "幻",
+      "stats": {
+        "生命": "114",
+        "速度": "120",
+        "物攻": "106",
+        "物防": "101",
+        "魔攻": "44",
+        "魔防": "69"
+      },
+      "trait": "张弛有度",
+      "trait_desc": "周末时自己获得双攻+40%，其他时间获得双防+40%。",
+      "evolution": "",
+      "stage": "最终形态",
+      "description": "",
+      "height": "0.65~0.87",
+      "bloodline_skill": "星星撞击,黑手,升龙咆哮,磁干扰,贯手,火爪,灵媒,荆棘爪,冷风,尾后针,虹光冲击,离子震荡,魅惑,念力膨胀,跺地,毒沼,肥皂泡,风矢",
+      "base_form": "布瓜蝌",
+      "skills": [
+        {
+          "name": "粒子对撞",
+          "damage": "0",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "力量增效",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得物攻+100%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "偷师",
+          "damage": "0",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复1能量。",
+          "attribute": "幻"
+        },
+        {
+          "name": "许愿星",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "空间压迫",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，敌方获得1层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星轨裂变",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超新星馈赠",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记，每使用1次，赋予的星陨印记层数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "偷袭",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，应对状态：本次技能威力变为3倍。",
+          "attribute": "普通"
+        },
+        {
+          "name": "双星",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "乘胜追击",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物伤，1连击，每次使用后，本技能连击数永久+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星星撞击",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "黑手",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，2连击。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "磁干扰",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "电"
+        },
+        {
+          "name": "贯手",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "武"
+        },
+        {
+          "name": "火爪",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "火"
+        },
+        {
+          "name": "灵媒",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "荆棘爪",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        },
+        {
+          "name": "冷风",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "冰"
+        },
+        {
+          "name": "尾后针",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "跺地",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "肥皂泡",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "风矢",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "乘风",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得速度+120。",
+          "attribute": "翼"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "取念",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成敌方任意精灵的技能，且该技能能耗-2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "地刺",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，应对状态：额外打断被应对技能。",
+          "attribute": "地"
+        },
+        {
+          "name": "复写",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成自己未携带的技能，且该技能能耗-2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "快速移动",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得速度+80，应对防御：改为速度+160。",
+          "attribute": "普通"
+        },
+        {
+          "name": "扇风",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，若先于敌方攻击，本次技能威力+50%。",
+          "attribute": "翼"
+        },
+        {
+          "name": "漫反射",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦每种系别中的至多1个技能，威力+35。",
+          "attribute": "光"
+        },
+        {
+          "name": "石肤术",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦自己获得物防+160%和魔防-60%。",
+          "attribute": "地"
+        },
+        {
+          "name": "震击",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成伤害，敌方获得连击数-3。",
+          "attribute": "地"
+        },
+        {
+          "name": "鸣沙陷阱",
+          "damage": "4",
+          "type": "物攻",
+          "description": "✦造成物伤，物防比敌方越高，本次技能威力越高。",
+          "attribute": "地"
+        },
+        {
+          "name": "龙卷风",
+          "damage": "5",
+          "type": "物攻",
+          "description": "✦造成物伤，迅捷，应对状态：本次技能威力变为1.5倍。",
+          "attribute": "翼"
+        },
+        {
+          "name": "粒子对撞",
+          "damage": "0",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "力量增效",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得物攻+100%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "偷师",
+          "damage": "0",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复1能量。",
+          "attribute": "幻"
+        },
+        {
+          "name": "许愿星",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "空间压迫",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，敌方获得1层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星轨裂变",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超新星馈赠",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得2层星陨印记，每使用1次，赋予的星陨印记层数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "偷袭",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，应对状态：本次技能威力变为3倍。",
+          "attribute": "普通"
+        },
+        {
+          "name": "双星",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "乘胜追击",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物伤，1连击，每次使用后，本技能连击数永久+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星星撞击",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "黑手",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，2连击。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "磁干扰",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "电"
+        },
+        {
+          "name": "贯手",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "武"
+        },
+        {
+          "name": "火爪",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "火"
+        },
+        {
+          "name": "灵媒",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "荆棘爪",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        },
+        {
+          "name": "冷风",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "冰"
+        },
+        {
+          "name": "尾后针",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "跺地",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "肥皂泡",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "风矢",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "乘风",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得速度+120。",
+          "attribute": "翼"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "取念",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成敌方任意精灵的技能，且该技能能耗-2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "地刺",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，应对状态：额外打断被应对技能。",
+          "attribute": "地"
+        },
+        {
+          "name": "复写",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成自己未携带的技能，且该技能能耗-2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "快速移动",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦自己获得速度+80，应对防御：改为速度+160。",
+          "attribute": "普通"
+        },
+        {
+          "name": "扇风",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，若先于敌方攻击，本次技能威力+50%。",
+          "attribute": "翼"
+        },
+        {
+          "name": "漫反射",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦每种系别中的至多1个技能，威力+35。",
+          "attribute": "光"
+        },
+        {
+          "name": "石肤术",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦自己获得物防+160%和魔防-60%。",
+          "attribute": "地"
+        },
+        {
+          "name": "震击",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成伤害，敌方获得连击数-3。",
+          "attribute": "地"
+        },
+        {
+          "name": "鸣沙陷阱",
+          "damage": "4",
+          "type": "物攻",
+          "description": "✦造成物伤，物防比敌方越高，本次技能威力越高。",
+          "attribute": "地"
+        },
+        {
+          "name": "龙卷风",
+          "damage": "5",
+          "type": "物攻",
+          "description": "✦造成物伤，迅捷，应对状态：本次技能威力变为1.5倍。",
+          "attribute": "翼"
+        }
+      ]
+    },
+    {
+      "name": "幽星光",
+      "url": "https://wiki.biligame.com/rocom/%E5%B9%BD%E6%98%9F%E5%85%89",
+      "attribute": "幻",
+      "stats": {
+        "生命": "49",
+        "速度": "75",
+        "物攻": "21",
+        "物防": "48",
+        "魔攻": "63",
+        "魔防": "63"
+      },
+      "trait": "守望星",
+      "trait_desc": "触发星陨时消耗一半层数，仍造成满层伤害。",
+      "evolution": "",
+      "stage": "Ⅰ阶",
+      "description": "夜幕的星光之下，这些奇妙的生灵在观测星空，思考并记录时会发出像唱歌一样的声音。它们就像在歌唱宇宙，赞颂复苏，诉说星河的曼妙与知识的无常。但是非常胆小，每当其他生物出现，它们又会隐身于夜空中。",
+      "height": "0.4~0.55",
+      "bloodline_skill": "星星撞击,黑手,升龙咆哮,磁干扰,贯手,火爪,灵媒,荆棘爪,冷风,尾后针,虹光冲击,离子震荡,魅惑,念力膨胀,跺地,毒沼,肥皂泡,风矢",
+      "base_form": "幽星光",
+      "skills": [
+        {
+          "name": "魔法增效",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦自己获得魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "鸣叫",
+          "damage": "0",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "针状物",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "幻"
+        },
+        {
+          "name": "风隐",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方和自己均脱离，先手-1。",
+          "attribute": "翼"
+        },
+        {
+          "name": "先发制人",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物理伤害，先手+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "乘风",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得速度+120。",
+          "attribute": "翼"
+        },
+        {
+          "name": "大爆炸",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超维投射",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得4层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "回旋风暴",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "坍缩",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若击败敌方，自己获得魔攻+70%。",
+          "attribute": "幻"
+        },
+        {
+          "name": "翼击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，迅捷。",
+          "attribute": "翼"
+        },
+        {
+          "name": "错乱",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：敌方获得3层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星星撞击",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "黑手",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，2连击。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "磁干扰",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "电"
+        },
+        {
+          "name": "贯手",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "武"
+        },
+        {
+          "name": "火爪",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "火"
+        },
+        {
+          "name": "灵媒",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "荆棘爪",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        },
+        {
+          "name": "冷风",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "冰"
+        },
+        {
+          "name": "尾后针",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "跺地",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "肥皂泡",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "风矢",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "倾泻",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若本次攻击未被防御技能应对，则驱散双方所有印记。",
+          "attribute": "普通"
+        },
+        {
+          "name": "嘲弄",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得魔攻+90%，若敌方本回合更换精灵，自己获得速度+70。",
+          "attribute": "幽"
+        },
+        {
+          "name": "四维降解",
+          "damage": "7",
+          "type": "魔攻",
+          "description": "✦造成魔伤，敌方每有1层印记，本技能能耗-1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "天光",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能系别和天气系别相同。",
+          "attribute": "光"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "恐吓",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "热身运动",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得连击数+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "追打",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，应对状态：本技能变为3连击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "退化",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得1层萌化。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "阻断",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：额外打断被应对技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "魔法增效",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦自己获得魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "鸣叫",
+          "damage": "0",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "针状物",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "幻"
+        },
+        {
+          "name": "风隐",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方和自己均脱离，先手-1。",
+          "attribute": "翼"
+        },
+        {
+          "name": "先发制人",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物理伤害，先手+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "乘风",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得速度+120。",
+          "attribute": "翼"
+        },
+        {
+          "name": "大爆炸",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超维投射",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得4层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "回旋风暴",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "坍缩",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若击败敌方，自己获得魔攻+70%。",
+          "attribute": "幻"
+        },
+        {
+          "name": "翼击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，迅捷。",
+          "attribute": "翼"
+        },
+        {
+          "name": "错乱",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：敌方获得3层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星星撞击",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "黑手",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，2连击。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "磁干扰",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "电"
+        },
+        {
+          "name": "贯手",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "武"
+        },
+        {
+          "name": "火爪",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "火"
+        },
+        {
+          "name": "灵媒",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "荆棘爪",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        },
+        {
+          "name": "冷风",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "冰"
+        },
+        {
+          "name": "尾后针",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "跺地",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "肥皂泡",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "风矢",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "倾泻",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若本次攻击未被防御技能应对，则驱散双方所有印记。",
+          "attribute": "普通"
+        },
+        {
+          "name": "嘲弄",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得魔攻+90%，若敌方本回合更换精灵，自己获得速度+70。",
+          "attribute": "幽"
+        },
+        {
+          "name": "四维降解",
+          "damage": "7",
+          "type": "魔攻",
+          "description": "✦造成魔伤，敌方每有1层印记，本技能能耗-1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "天光",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能系别和天气系别相同。",
+          "attribute": "光"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "恐吓",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "热身运动",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得连击数+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "追打",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，应对状态：本技能变为3连击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "退化",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得1层萌化。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "阻断",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：额外打断被应对技能。",
+          "attribute": "普通"
+        }
+      ]
+    },
+    {
+      "name": "曜星光",
+      "url": "https://wiki.biligame.com/rocom/%E6%9B%9C%E6%98%9F%E5%85%89",
+      "attribute": "幻",
+      "stats": {
+        "生命": "65",
+        "速度": "100",
+        "物攻": "28",
+        "物防": "64",
+        "魔攻": "84",
+        "魔防": "84"
+      },
+      "trait": "守望星",
+      "trait_desc": "触发星陨时消耗一半层数，仍造成满层伤害。",
+      "evolution": "",
+      "stage": "Ⅱ阶",
+      "description": "越来越多的行星汇聚在它们身侧，从星辰的辐照微波中，它们能横跨时间，读出数亿年的知识与奥妙。每当它们转动身体周围的行星，可以改变月相，转变天气，传闻如果有洛克在它们出没的高山附近许愿下流星雨，就会被实现。",
+      "height": "0.88~1.05",
+      "bloodline_skill": "星星撞击,黑手,升龙咆哮,磁干扰,贯手,火爪,灵媒,荆棘爪,冷风,尾后针,虹光冲击,离子震荡,魅惑,念力膨胀,跺地,毒沼,肥皂泡,风矢",
+      "base_form": "幽星光",
+      "skills": [
+        {
+          "name": "魔法增效",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦自己获得魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "鸣叫",
+          "damage": "0",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "针状物",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "幻"
+        },
+        {
+          "name": "风隐",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方和自己均脱离，先手-1。",
+          "attribute": "翼"
+        },
+        {
+          "name": "先发制人",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物理伤害，先手+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "乘风",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得速度+120。",
+          "attribute": "翼"
+        },
+        {
+          "name": "大爆炸",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超维投射",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得4层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "回旋风暴",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "坍缩",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若击败敌方，自己获得魔攻+70%。",
+          "attribute": "幻"
+        },
+        {
+          "name": "翼击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，迅捷。",
+          "attribute": "翼"
+        },
+        {
+          "name": "错乱",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：敌方获得3层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星星撞击",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "黑手",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，2连击。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "磁干扰",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "电"
+        },
+        {
+          "name": "贯手",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "武"
+        },
+        {
+          "name": "火爪",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "火"
+        },
+        {
+          "name": "灵媒",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "荆棘爪",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        },
+        {
+          "name": "冷风",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "冰"
+        },
+        {
+          "name": "尾后针",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "跺地",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "肥皂泡",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "风矢",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "倾泻",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若本次攻击未被防御技能应对，则驱散双方所有印记。",
+          "attribute": "普通"
+        },
+        {
+          "name": "嘲弄",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得魔攻+90%，若敌方本回合更换精灵，自己获得速度+70。",
+          "attribute": "幽"
+        },
+        {
+          "name": "四维降解",
+          "damage": "7",
+          "type": "魔攻",
+          "description": "✦造成魔伤，敌方每有1层印记，本技能能耗-1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "天光",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能系别和天气系别相同。",
+          "attribute": "光"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "恐吓",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "热身运动",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得连击数+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "追打",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，应对状态：本技能变为3连击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "退化",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得1层萌化。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "阻断",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：额外打断被应对技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "魔法增效",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦自己获得魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "鸣叫",
+          "damage": "0",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "针状物",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "幻"
+        },
+        {
+          "name": "风隐",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方和自己均脱离，先手-1。",
+          "attribute": "翼"
+        },
+        {
+          "name": "先发制人",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物理伤害，先手+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "乘风",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得速度+120。",
+          "attribute": "翼"
+        },
+        {
+          "name": "大爆炸",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超维投射",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得4层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "回旋风暴",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "坍缩",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若击败敌方，自己获得魔攻+70%。",
+          "attribute": "幻"
+        },
+        {
+          "name": "翼击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，迅捷。",
+          "attribute": "翼"
+        },
+        {
+          "name": "错乱",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：敌方获得3层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星星撞击",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "黑手",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，2连击。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "磁干扰",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "电"
+        },
+        {
+          "name": "贯手",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "武"
+        },
+        {
+          "name": "火爪",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "火"
+        },
+        {
+          "name": "灵媒",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "荆棘爪",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        },
+        {
+          "name": "冷风",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "冰"
+        },
+        {
+          "name": "尾后针",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "跺地",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "肥皂泡",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "风矢",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "倾泻",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若本次攻击未被防御技能应对，则驱散双方所有印记。",
+          "attribute": "普通"
+        },
+        {
+          "name": "嘲弄",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得魔攻+90%，若敌方本回合更换精灵，自己获得速度+70。",
+          "attribute": "幽"
+        },
+        {
+          "name": "四维降解",
+          "damage": "7",
+          "type": "魔攻",
+          "description": "✦造成魔伤，敌方每有1层印记，本技能能耗-1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "天光",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能系别和天气系别相同。",
+          "attribute": "光"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "恐吓",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "热身运动",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得连击数+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "追打",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，应对状态：本技能变为3连击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "退化",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得1层萌化。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "阻断",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：额外打断被应对技能。",
+          "attribute": "普通"
+        }
+      ]
+    },
+    {
+      "name": "暮星辰",
+      "url": "https://wiki.biligame.com/rocom/%E6%9A%AE%E6%98%9F%E8%BE%B0",
+      "attribute": "幻",
+      "stats": {
+        "生命": "81",
+        "速度": "125",
+        "物攻": "35",
+        "物防": "80",
+        "魔攻": "106",
+        "魔防": "105"
+      },
+      "trait": "守望星",
+      "trait_desc": "触发星陨时消耗一半层数，仍造成满层伤害。",
+      "evolution": "",
+      "stage": "最终形态",
+      "description": "当知识积累到一定程度，曜星光便会和星辰共鸣，化身暮星辰。一颗星辰寂灭，一颗星辰升起。涌起的黑洞已然吞噬了它的心灵。无穷无尽的冰冷与空洞啊——但是它依然在等待，等待初生的行星，等待初生的小小洛克来到它的面前。",
+      "height": "1.85~2.05",
+      "bloodline_skill": "星星撞击,黑手,升龙咆哮,磁干扰,贯手,火爪,灵媒,荆棘爪,冷风,尾后针,虹光冲击,离子震荡,魅惑,念力膨胀,跺地,毒沼,肥皂泡,风矢",
+      "base_form": "幽星光",
+      "skills": [
+        {
+          "name": "魔法增效",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦自己获得魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "鸣叫",
+          "damage": "0",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "针状物",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "幻"
+        },
+        {
+          "name": "风隐",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方和自己均脱离，先手-1。",
+          "attribute": "翼"
+        },
+        {
+          "name": "先发制人",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物理伤害，先手+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "乘风",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得速度+120。",
+          "attribute": "翼"
+        },
+        {
+          "name": "大爆炸",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超维投射",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得4层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "回旋风暴",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "坍缩",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若击败敌方，自己获得魔攻+70%。",
+          "attribute": "幻"
+        },
+        {
+          "name": "翼击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，迅捷。",
+          "attribute": "翼"
+        },
+        {
+          "name": "错乱",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：敌方获得3层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星星撞击",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "黑手",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，2连击。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "磁干扰",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "电"
+        },
+        {
+          "name": "贯手",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "武"
+        },
+        {
+          "name": "火爪",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "火"
+        },
+        {
+          "name": "灵媒",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "荆棘爪",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        },
+        {
+          "name": "冷风",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "冰"
+        },
+        {
+          "name": "尾后针",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "跺地",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "肥皂泡",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "风矢",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "倾泻",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若本次攻击未被防御技能应对，则驱散双方所有印记。",
+          "attribute": "普通"
+        },
+        {
+          "name": "嘲弄",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得魔攻+90%，若敌方本回合更换精灵，自己获得速度+70。",
+          "attribute": "幽"
+        },
+        {
+          "name": "四维降解",
+          "damage": "7",
+          "type": "魔攻",
+          "description": "✦造成魔伤，敌方每有1层印记，本技能能耗-1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "天光",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能系别和天气系别相同。",
+          "attribute": "光"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "恐吓",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "热身运动",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得连击数+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "追打",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，应对状态：本技能变为3连击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "退化",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得1层萌化。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "阻断",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：额外打断被应对技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "魔法增效",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦自己获得魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "鸣叫",
+          "damage": "0",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "针状物",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "幻"
+        },
+        {
+          "name": "风隐",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方和自己均脱离，先手-1。",
+          "attribute": "翼"
+        },
+        {
+          "name": "先发制人",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物理伤害，先手+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "乘风",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得速度+120。",
+          "attribute": "翼"
+        },
+        {
+          "name": "大爆炸",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "超维投射",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得4层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "回旋风暴",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "二律背反",
+          "damage": "4",
+          "type": "状态",
+          "description": "✦敌方获得3层星陨印记，应对防御：额外使敌方星陨印记层数翻倍。",
+          "attribute": "幻"
+        },
+        {
+          "name": "坍缩",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若击败敌方，自己获得魔攻+70%。",
+          "attribute": "幻"
+        },
+        {
+          "name": "翼击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，迅捷。",
+          "attribute": "翼"
+        },
+        {
+          "name": "错乱",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：敌方获得3层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星星撞击",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "普通"
+        },
+        {
+          "name": "黑手",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，2连击。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "磁干扰",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "电"
+        },
+        {
+          "name": "贯手",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "武"
+        },
+        {
+          "name": "火爪",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "火"
+        },
+        {
+          "name": "灵媒",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "荆棘爪",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        },
+        {
+          "name": "冷风",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "冰"
+        },
+        {
+          "name": "尾后针",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "跺地",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "肥皂泡",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "风矢",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "翼"
+        },
+        {
+          "name": "借用",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成己方队伍中其他精灵的技能。",
+          "attribute": "普通"
+        },
+        {
+          "name": "倾泻",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，若本次攻击未被防御技能应对，则驱散双方所有印记。",
+          "attribute": "普通"
+        },
+        {
+          "name": "嘲弄",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得魔攻+90%，若敌方本回合更换精灵，自己获得速度+70。",
+          "attribute": "幽"
+        },
+        {
+          "name": "四维降解",
+          "damage": "7",
+          "type": "魔攻",
+          "description": "✦造成魔伤，敌方每有1层印记，本技能能耗-1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "天光",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能系别和天气系别相同。",
+          "attribute": "光"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "恐吓",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "热身运动",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得连击数+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "追打",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，应对状态：本技能变为3连击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "退化",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦敌方获得1层萌化。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "阻断",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：额外打断被应对技能。",
+          "attribute": "普通"
+        }
+      ]
+    },
+    {
+      "name": "哭哭菇",
+      "url": "https://wiki.biligame.com/rocom/%E5%93%AD%E5%93%AD%E8%8F%87",
+      "attribute": "幻",
+      "stats": {
+        "生命": "74",
+        "速度": "36",
+        "物攻": "38",
+        "物防": "30",
+        "魔攻": "41",
+        "魔防": "60"
+      },
+      "trait": "吸积盘",
+      "trait_desc": "回合结束时，敌方获得2层星陨印记。",
+      "evolution": "",
+      "stage": "Ⅰ阶",
+      "description": "成群地栖息在潮湿少光的地域，分泌出来的粘液具有独特的气味，引诱旅人深入密林，吸入过多这种气体便会不停流泪。",
+      "height": "0.33~0.47",
+      "bloodline_skill": "防反,等价交换,升龙咆哮,集中,反击拳,火焰护盾,虚化,蜡质膜,雪替身,掩护,虹光冲击,离子震荡,魅惑,念力膨胀,淤泥表皮,毒沼,水弹枪,羽翼庇护",
+      "base_form": "哭哭菇",
+      "skills": [
+        {
+          "name": "偷师",
+          "damage": "0",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复1能量。",
+          "attribute": "幻"
+        },
+        {
+          "name": "耀眼",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得连击数-4。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星云漩涡",
+          "damage": "1",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星链",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦2连击，每次连击使敌方获得1层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "针状物",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "幻"
+        },
+        {
+          "name": "嗜痛",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：期间自己每次受到伤害，获得双攻+40%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "当头棒喝",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，若敌方本回合更换精灵，本次技能威力+100。",
+          "attribute": "普通"
+        },
+        {
+          "name": "触底强击",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，使用后若能量耗尽，本次技能威力+120。",
+          "attribute": "普通"
+        },
+        {
+          "name": "血气",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：本回合受到致命伤害时，保留1生命值。",
+          "attribute": "普通"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "四维降解",
+          "damage": "7",
+          "type": "魔攻",
+          "description": "✦造成魔伤，敌方每有1层印记，本技能能耗-1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "冥想",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "错乱",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：敌方获得3层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "突袭",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：本次技能威力变为3倍。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防反",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：自己获得物攻和魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "等价交换",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤90%，应对攻击：自己获得50%吸血。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "集中",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己回合结束返场。",
+          "attribute": "电"
+        },
+        {
+          "name": "反击拳",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物伤，2连击，若后手攻击，改为3连击。",
+          "attribute": "武"
+        },
+        {
+          "name": "火焰护盾",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：敌方获得6层灼烧。",
+          "attribute": "火"
+        },
+        {
+          "name": "虚化",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己获得魔防+70%。",
+          "attribute": "幽"
+        },
+        {
+          "name": "蜡质膜",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：回复3能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "雪替身",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：回复能量，回复值等于被应对技能能耗的2倍。",
+          "attribute": "冰"
+        },
+        {
+          "name": "掩护",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，紧急脱离，应对攻击：下个入场精灵获得减伤。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "淤泥表皮",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：敌方获得连击数-3。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "水弹枪",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "羽翼庇护",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：自己获得连击数+2。",
+          "attribute": "翼"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "先发制人",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物理伤害，先手+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "吓退",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：敌方脱离。",
+          "attribute": "普通"
+        },
+        {
+          "name": "复写",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成自己未携带的技能，且该技能能耗-2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "幻象",
+          "damage": "1",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "恐吓",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "报复",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：敌方失去3能量。",
+          "attribute": "幽"
+        },
+        {
+          "name": "无畏之心",
+          "damage": "5",
+          "type": "防御",
+          "description": "✦减伤100%，应对攻击：减免的伤害变为回复自己生命，且本技能能耗永久+2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "汲取",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦造成魔伤，并吸血100%。",
+          "attribute": "草"
+        },
+        {
+          "name": "热身运动",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得连击数+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "纤维化",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己获得物防+70%。",
+          "attribute": "草"
+        },
+        {
+          "name": "花炮",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦2连击，每次连击自己获得魔攻+60%。",
+          "attribute": "草"
+        },
+        {
+          "name": "藤绞",
+          "damage": "4",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复5能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "酶浓度调整",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己回复20%生命。",
+          "attribute": "草"
+        },
+        {
+          "name": "顶端优势",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        },
+        {
+          "name": "偷师",
+          "damage": "0",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复1能量。",
+          "attribute": "幻"
+        },
+        {
+          "name": "耀眼",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得连击数-4。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星云漩涡",
+          "damage": "1",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星链",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦2连击，每次连击使敌方获得1层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "针状物",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "幻"
+        },
+        {
+          "name": "嗜痛",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：期间自己每次受到伤害，获得双攻+40%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "当头棒喝",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，若敌方本回合更换精灵，本次技能威力+100。",
+          "attribute": "普通"
+        },
+        {
+          "name": "触底强击",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，使用后若能量耗尽，本次技能威力+120。",
+          "attribute": "普通"
+        },
+        {
+          "name": "血气",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：本回合受到致命伤害时，保留1生命值。",
+          "attribute": "普通"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "四维降解",
+          "damage": "7",
+          "type": "魔攻",
+          "description": "✦造成魔伤，敌方每有1层印记，本技能能耗-1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "冥想",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "错乱",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：敌方获得3层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "突袭",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：本次技能威力变为3倍。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防反",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：自己获得物攻和魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "等价交换",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤90%，应对攻击：自己获得50%吸血。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "集中",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己回合结束返场。",
+          "attribute": "电"
+        },
+        {
+          "name": "反击拳",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物伤，2连击，若后手攻击，改为3连击。",
+          "attribute": "武"
+        },
+        {
+          "name": "火焰护盾",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：敌方获得6层灼烧。",
+          "attribute": "火"
+        },
+        {
+          "name": "虚化",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己获得魔防+70%。",
+          "attribute": "幽"
+        },
+        {
+          "name": "蜡质膜",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：回复3能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "雪替身",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：回复能量，回复值等于被应对技能能耗的2倍。",
+          "attribute": "冰"
+        },
+        {
+          "name": "掩护",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，紧急脱离，应对攻击：下个入场精灵获得减伤。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "淤泥表皮",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：敌方获得连击数-3。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "水弹枪",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "羽翼庇护",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：自己获得连击数+2。",
+          "attribute": "翼"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "先发制人",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物理伤害，先手+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "吓退",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：敌方脱离。",
+          "attribute": "普通"
+        },
+        {
+          "name": "复写",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成自己未携带的技能，且该技能能耗-2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "幻象",
+          "damage": "1",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "恐吓",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "报复",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：敌方失去3能量。",
+          "attribute": "幽"
+        },
+        {
+          "name": "无畏之心",
+          "damage": "5",
+          "type": "防御",
+          "description": "✦减伤100%，应对攻击：减免的伤害变为回复自己生命，且本技能能耗永久+2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "汲取",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦造成魔伤，并吸血100%。",
+          "attribute": "草"
+        },
+        {
+          "name": "热身运动",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得连击数+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "纤维化",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己获得物防+70%。",
+          "attribute": "草"
+        },
+        {
+          "name": "花炮",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦2连击，每次连击自己获得魔攻+60%。",
+          "attribute": "草"
+        },
+        {
+          "name": "藤绞",
+          "damage": "4",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复5能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "酶浓度调整",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己回复20%生命。",
+          "attribute": "草"
+        },
+        {
+          "name": "顶端优势",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        }
+      ]
+    },
+    {
+      "name": "怖须菇",
+      "url": "https://wiki.biligame.com/rocom/%E6%80%96%E9%A1%BB%E8%8F%87",
+      "attribute": "幻",
+      "stats": {
+        "生命": "99",
+        "速度": "48",
+        "物攻": "50",
+        "物防": "40",
+        "魔攻": "55",
+        "魔防": "80"
+      },
+      "trait": "吸积盘",
+      "trait_desc": "回合结束时，敌方获得2层星陨印记。",
+      "evolution": "",
+      "stage": "Ⅱ阶",
+      "description": "会将身体埋入土壤中，依靠独特的腺体将吸收的水分转化为带有毒性的黏液，干燥与炎热时，散发的气味微微发酸，闻到会想起悲伤的事情。",
+      "height": "0.69~0.99",
+      "bloodline_skill": "防反,等价交换,升龙咆哮,集中,反击拳,火焰护盾,虚化,蜡质膜,雪替身,掩护,虹光冲击,离子震荡,魅惑,念力膨胀,淤泥表皮,毒沼,水弹枪,羽翼庇护",
+      "base_form": "哭哭菇",
+      "skills": [
+        {
+          "name": "偷师",
+          "damage": "0",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复1能量。",
+          "attribute": "幻"
+        },
+        {
+          "name": "耀眼",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得连击数-4。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星云漩涡",
+          "damage": "1",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星链",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦2连击，每次连击使敌方获得1层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "针状物",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "幻"
+        },
+        {
+          "name": "嗜痛",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：期间自己每次受到伤害，获得双攻+40%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "当头棒喝",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，若敌方本回合更换精灵，本次技能威力+100。",
+          "attribute": "普通"
+        },
+        {
+          "name": "触底强击",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，使用后若能量耗尽，本次技能威力+120。",
+          "attribute": "普通"
+        },
+        {
+          "name": "血气",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：本回合受到致命伤害时，保留1生命值。",
+          "attribute": "普通"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "四维降解",
+          "damage": "7",
+          "type": "魔攻",
+          "description": "✦造成魔伤，敌方每有1层印记，本技能能耗-1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "冥想",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "错乱",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：敌方获得3层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "突袭",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：本次技能威力变为3倍。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防反",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：自己获得物攻和魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "等价交换",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤90%，应对攻击：自己获得50%吸血。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "集中",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己回合结束返场。",
+          "attribute": "电"
+        },
+        {
+          "name": "反击拳",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物伤，2连击，若后手攻击，改为3连击。",
+          "attribute": "武"
+        },
+        {
+          "name": "火焰护盾",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：敌方获得6层灼烧。",
+          "attribute": "火"
+        },
+        {
+          "name": "虚化",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己获得魔防+70%。",
+          "attribute": "幽"
+        },
+        {
+          "name": "蜡质膜",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：回复3能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "雪替身",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：回复能量，回复值等于被应对技能能耗的2倍。",
+          "attribute": "冰"
+        },
+        {
+          "name": "掩护",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，紧急脱离，应对攻击：下个入场精灵获得减伤。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "淤泥表皮",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：敌方获得连击数-3。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "水弹枪",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "羽翼庇护",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：自己获得连击数+2。",
+          "attribute": "翼"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "先发制人",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物理伤害，先手+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "吓退",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：敌方脱离。",
+          "attribute": "普通"
+        },
+        {
+          "name": "复写",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成自己未携带的技能，且该技能能耗-2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "幻象",
+          "damage": "1",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "恐吓",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "报复",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：敌方失去3能量。",
+          "attribute": "幽"
+        },
+        {
+          "name": "无畏之心",
+          "damage": "5",
+          "type": "防御",
+          "description": "✦减伤100%，应对攻击：减免的伤害变为回复自己生命，且本技能能耗永久+2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "汲取",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦造成魔伤，并吸血100%。",
+          "attribute": "草"
+        },
+        {
+          "name": "热身运动",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得连击数+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "纤维化",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己获得物防+70%。",
+          "attribute": "草"
+        },
+        {
+          "name": "花炮",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦2连击，每次连击自己获得魔攻+60%。",
+          "attribute": "草"
+        },
+        {
+          "name": "藤绞",
+          "damage": "4",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复5能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "酶浓度调整",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己回复20%生命。",
+          "attribute": "草"
+        },
+        {
+          "name": "顶端优势",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        },
+        {
+          "name": "偷师",
+          "damage": "0",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复1能量。",
+          "attribute": "幻"
+        },
+        {
+          "name": "耀眼",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得连击数-4。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星云漩涡",
+          "damage": "1",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星链",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦2连击，每次连击使敌方获得1层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "针状物",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "幻"
+        },
+        {
+          "name": "嗜痛",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：期间自己每次受到伤害，获得双攻+40%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "当头棒喝",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，若敌方本回合更换精灵，本次技能威力+100。",
+          "attribute": "普通"
+        },
+        {
+          "name": "触底强击",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，使用后若能量耗尽，本次技能威力+120。",
+          "attribute": "普通"
+        },
+        {
+          "name": "血气",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：本回合受到致命伤害时，保留1生命值。",
+          "attribute": "普通"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "四维降解",
+          "damage": "7",
+          "type": "魔攻",
+          "description": "✦造成魔伤，敌方每有1层印记，本技能能耗-1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "冥想",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "错乱",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：敌方获得3层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "突袭",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：本次技能威力变为3倍。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防反",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：自己获得物攻和魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "等价交换",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤90%，应对攻击：自己获得50%吸血。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "集中",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己回合结束返场。",
+          "attribute": "电"
+        },
+        {
+          "name": "反击拳",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物伤，2连击，若后手攻击，改为3连击。",
+          "attribute": "武"
+        },
+        {
+          "name": "火焰护盾",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：敌方获得6层灼烧。",
+          "attribute": "火"
+        },
+        {
+          "name": "虚化",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己获得魔防+70%。",
+          "attribute": "幽"
+        },
+        {
+          "name": "蜡质膜",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：回复3能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "雪替身",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：回复能量，回复值等于被应对技能能耗的2倍。",
+          "attribute": "冰"
+        },
+        {
+          "name": "掩护",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，紧急脱离，应对攻击：下个入场精灵获得减伤。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "淤泥表皮",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：敌方获得连击数-3。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "水弹枪",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "羽翼庇护",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：自己获得连击数+2。",
+          "attribute": "翼"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "先发制人",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物理伤害，先手+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "吓退",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：敌方脱离。",
+          "attribute": "普通"
+        },
+        {
+          "name": "复写",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成自己未携带的技能，且该技能能耗-2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "幻象",
+          "damage": "1",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "恐吓",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "报复",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：敌方失去3能量。",
+          "attribute": "幽"
+        },
+        {
+          "name": "无畏之心",
+          "damage": "5",
+          "type": "防御",
+          "description": "✦减伤100%，应对攻击：减免的伤害变为回复自己生命，且本技能能耗永久+2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "汲取",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦造成魔伤，并吸血100%。",
+          "attribute": "草"
+        },
+        {
+          "name": "热身运动",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得连击数+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "纤维化",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己获得物防+70%。",
+          "attribute": "草"
+        },
+        {
+          "name": "花炮",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦2连击，每次连击自己获得魔攻+60%。",
+          "attribute": "草"
+        },
+        {
+          "name": "藤绞",
+          "damage": "4",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复5能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "酶浓度调整",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己回复20%生命。",
+          "attribute": "草"
+        },
+        {
+          "name": "顶端优势",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        }
+      ]
+    },
+    {
+      "name": "怖哭菇",
+      "url": "https://wiki.biligame.com/rocom/%E6%80%96%E5%93%AD%E8%8F%87",
+      "attribute": "幻",
+      "stats": {
+        "生命": "124",
+        "速度": "60",
+        "物攻": "63",
+        "物防": "50",
+        "魔攻": "69",
+        "魔防": "100"
+      },
+      "trait": "吸积盘",
+      "trait_desc": "回合结束时，敌方获得2层星陨印记。",
+      "evolution": "",
+      "stage": "最终形态",
+      "description": "长期在暗处生存，双目视觉逐渐退化，演化出了胸前能够探测、储存幻系能量的触手。幻系能量凝聚在菌柄中，赋予了其极强的再生能力，即便是经过火焰的炙烤，依旧能迅速生出饱满的躯体。",
+      "height": "1.23~1.76",
+      "bloodline_skill": "防反,等价交换,升龙咆哮,集中,反击拳,火焰护盾,虚化,蜡质膜,雪替身,掩护,虹光冲击,离子震荡,魅惑,念力膨胀,淤泥表皮,毒沼,水弹枪,羽翼庇护",
+      "base_form": "哭哭菇",
+      "skills": [
+        {
+          "name": "偷师",
+          "damage": "0",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复1能量。",
+          "attribute": "幻"
+        },
+        {
+          "name": "耀眼",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得连击数-4。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星云漩涡",
+          "damage": "1",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星链",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦2连击，每次连击使敌方获得1层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "针状物",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "幻"
+        },
+        {
+          "name": "嗜痛",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：期间自己每次受到伤害，获得双攻+40%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "当头棒喝",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，若敌方本回合更换精灵，本次技能威力+100。",
+          "attribute": "普通"
+        },
+        {
+          "name": "触底强击",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，使用后若能量耗尽，本次技能威力+120。",
+          "attribute": "普通"
+        },
+        {
+          "name": "血气",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：本回合受到致命伤害时，保留1生命值。",
+          "attribute": "普通"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "四维降解",
+          "damage": "7",
+          "type": "魔攻",
+          "description": "✦造成魔伤，敌方每有1层印记，本技能能耗-1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "冥想",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "错乱",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：敌方获得3层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "突袭",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：本次技能威力变为3倍。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防反",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：自己获得物攻和魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "等价交换",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤90%，应对攻击：自己获得50%吸血。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "集中",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己回合结束返场。",
+          "attribute": "电"
+        },
+        {
+          "name": "反击拳",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物伤，2连击，若后手攻击，改为3连击。",
+          "attribute": "武"
+        },
+        {
+          "name": "火焰护盾",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：敌方获得6层灼烧。",
+          "attribute": "火"
+        },
+        {
+          "name": "虚化",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己获得魔防+70%。",
+          "attribute": "幽"
+        },
+        {
+          "name": "蜡质膜",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：回复3能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "雪替身",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：回复能量，回复值等于被应对技能能耗的2倍。",
+          "attribute": "冰"
+        },
+        {
+          "name": "掩护",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，紧急脱离，应对攻击：下个入场精灵获得减伤。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "淤泥表皮",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：敌方获得连击数-3。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "水弹枪",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "羽翼庇护",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：自己获得连击数+2。",
+          "attribute": "翼"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "先发制人",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物理伤害，先手+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "吓退",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：敌方脱离。",
+          "attribute": "普通"
+        },
+        {
+          "name": "复写",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成自己未携带的技能，且该技能能耗-2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "幻象",
+          "damage": "1",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "恐吓",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "报复",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：敌方失去3能量。",
+          "attribute": "幽"
+        },
+        {
+          "name": "无畏之心",
+          "damage": "5",
+          "type": "防御",
+          "description": "✦减伤100%，应对攻击：减免的伤害变为回复自己生命，且本技能能耗永久+2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "汲取",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦造成魔伤，并吸血100%。",
+          "attribute": "草"
+        },
+        {
+          "name": "热身运动",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得连击数+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "纤维化",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己获得物防+70%。",
+          "attribute": "草"
+        },
+        {
+          "name": "花炮",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦2连击，每次连击自己获得魔攻+60%。",
+          "attribute": "草"
+        },
+        {
+          "name": "藤绞",
+          "damage": "4",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复5能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "酶浓度调整",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己回复20%生命。",
+          "attribute": "草"
+        },
+        {
+          "name": "顶端优势",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        },
+        {
+          "name": "偷师",
+          "damage": "0",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复1能量。",
+          "attribute": "幻"
+        },
+        {
+          "name": "耀眼",
+          "damage": "1",
+          "type": "状态",
+          "description": "✦敌方获得连击数-4。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防御",
+          "damage": "1",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击。",
+          "attribute": "普通"
+        },
+        {
+          "name": "星云漩涡",
+          "damage": "1",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "星链",
+          "damage": "3",
+          "type": "状态",
+          "description": "✦2连击，每次连击使敌方获得1层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "针状物",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，3连击。",
+          "attribute": "幻"
+        },
+        {
+          "name": "嗜痛",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：期间自己每次受到伤害，获得双攻+40%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "当头棒喝",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦造成物伤，若敌方本回合更换精灵，本次技能威力+100。",
+          "attribute": "普通"
+        },
+        {
+          "name": "触底强击",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，使用后若能量耗尽，本次技能威力+120。",
+          "attribute": "普通"
+        },
+        {
+          "name": "血气",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：本回合受到致命伤害时，保留1生命值。",
+          "attribute": "普通"
+        },
+        {
+          "name": "多维击打",
+          "damage": "4",
+          "type": "魔攻",
+          "description": "✦造成魔伤，1连击，敌方每有1层星陨印记，本次技能连击数+1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "四维降解",
+          "damage": "7",
+          "type": "魔攻",
+          "description": "✦造成魔伤，敌方每有1层印记，本技能能耗-1。",
+          "attribute": "幻"
+        },
+        {
+          "name": "冥想",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：敌方获得2层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "错乱",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：敌方获得3层星陨印记。",
+          "attribute": "幻"
+        },
+        {
+          "name": "突袭",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦造成魔伤，应对状态：本次技能威力变为3倍。",
+          "attribute": "普通"
+        },
+        {
+          "name": "防反",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：自己获得物攻和魔攻+70%。",
+          "attribute": "普通"
+        },
+        {
+          "name": "等价交换",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤90%，应对攻击：自己获得50%吸血。",
+          "attribute": "恶"
+        },
+        {
+          "name": "升龙咆哮",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦蓄力，对敌方造成魔法伤害。",
+          "attribute": "龙"
+        },
+        {
+          "name": "集中",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己回合结束返场。",
+          "attribute": "电"
+        },
+        {
+          "name": "反击拳",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物伤，2连击，若后手攻击，改为3连击。",
+          "attribute": "武"
+        },
+        {
+          "name": "火焰护盾",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：敌方获得6层灼烧。",
+          "attribute": "火"
+        },
+        {
+          "name": "虚化",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己获得魔防+70%。",
+          "attribute": "幽"
+        },
+        {
+          "name": "蜡质膜",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：回复3能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "雪替身",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：回复能量，回复值等于被应对技能能耗的2倍。",
+          "attribute": "冰"
+        },
+        {
+          "name": "掩护",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，紧急脱离，应对攻击：下个入场精灵获得减伤。",
+          "attribute": "虫"
+        },
+        {
+          "name": "虹光冲击",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "光"
+        },
+        {
+          "name": "离子震荡",
+          "damage": "3",
+          "type": "魔攻",
+          "description": "✦造成魔伤，本技能位于3号位时威力+40，传动1。",
+          "attribute": "机械"
+        },
+        {
+          "name": "魅惑",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "萌"
+        },
+        {
+          "name": "念力膨胀",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幻"
+        },
+        {
+          "name": "淤泥表皮",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：敌方获得连击数-3。",
+          "attribute": "地"
+        },
+        {
+          "name": "毒沼",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "毒"
+        },
+        {
+          "name": "水弹枪",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "水"
+        },
+        {
+          "name": "羽翼庇护",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：自己获得连击数+2。",
+          "attribute": "翼"
+        },
+        {
+          "name": "休息回复",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己回复30%生命。",
+          "attribute": "普通"
+        },
+        {
+          "name": "先发制人",
+          "damage": "2",
+          "type": "物攻",
+          "description": "✦造成物理伤害，先手+1。",
+          "attribute": "普通"
+        },
+        {
+          "name": "吓退",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤60%，应对攻击：敌方脱离。",
+          "attribute": "普通"
+        },
+        {
+          "name": "复写",
+          "damage": "0",
+          "type": "状态",
+          "description": "✦每回合随机变成自己未携带的技能，且该技能能耗-2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "幻象",
+          "damage": "1",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "心灵洞悉",
+          "damage": "7",
+          "type": "状态",
+          "description": "✦敌方获得星陨印记，获得层数等于敌方印记层数。",
+          "attribute": "幻"
+        },
+        {
+          "name": "恐吓",
+          "damage": "2",
+          "type": "魔攻",
+          "description": "✦对敌方精灵造成魔法伤害。",
+          "attribute": "幽"
+        },
+        {
+          "name": "报复",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤70%，应对攻击：敌方失去3能量。",
+          "attribute": "幽"
+        },
+        {
+          "name": "无畏之心",
+          "damage": "5",
+          "type": "防御",
+          "description": "✦减伤100%，应对攻击：减免的伤害变为回复自己生命，且本技能能耗永久+2。",
+          "attribute": "普通"
+        },
+        {
+          "name": "汲取",
+          "damage": "1",
+          "type": "魔攻",
+          "description": "✦造成魔伤，并吸血100%。",
+          "attribute": "草"
+        },
+        {
+          "name": "热身运动",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦自己获得连击数+3。",
+          "attribute": "普通"
+        },
+        {
+          "name": "纤维化",
+          "damage": "2",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己获得物防+70%。",
+          "attribute": "草"
+        },
+        {
+          "name": "花炮",
+          "damage": "2",
+          "type": "状态",
+          "description": "✦2连击，每次连击自己获得魔攻+60%。",
+          "attribute": "草"
+        },
+        {
+          "name": "藤绞",
+          "damage": "4",
+          "type": "物攻",
+          "description": "✦造成物伤，自己回复5能量。",
+          "attribute": "草"
+        },
+        {
+          "name": "酶浓度调整",
+          "damage": "3",
+          "type": "防御",
+          "description": "✦减伤80%，应对攻击：自己回复20%生命。",
+          "attribute": "草"
+        },
+        {
+          "name": "顶端优势",
+          "damage": "3",
+          "type": "物攻",
+          "description": "✦对敌方精灵造成物理伤害。",
+          "attribute": "草"
+        }
+      ]
+    }
+  ]
+}
