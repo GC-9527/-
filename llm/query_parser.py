@@ -69,14 +69,32 @@ class QueryIntentParser:
     ITEM_DETAIL = "item_detail"               # 道具详情
     ITEM_RARITY_QUERY = "item_rarity_query"   # 道具稀有度查询
     ITEM_CATEGORY_QUERY = "item_category_query"  # 道具分类查询
+
+    # ========== 知识图谱全覆盖新增意图 ==========
+    TYPE_ADVANTAGE_QUERY = "type_advantage_query"     # 属性克制查询（X克制什么）
+    TYPE_WEAKNESS_QUERY = "type_weakness_query"       # 属性弱点查询（X被什么克制）
+    FRUIT_ATTRACT_QUERY = "fruit_attract_query"       # 果实吸引精灵查询
+    ITEM_SOURCE_QUERY = "item_source_query"           # 道具来源查询
+    FURNITURE_SOURCE_QUERY = "furniture_source_query" # 家具来源查询
+    FRUIT_SOURCE_QUERY = "fruit_source_query"         # 果实来源查询
     
     # ========== 通用意图 ==========
     COMPOSITE_QUERY = "composite_query"       # 复合查询
     GLOBAL_STATS = "global_stats"             # 全局统计
     FUZZY_SEARCH = "fuzzy_search"             # 模糊搜索
 
+    # ========== 策略模块意图 ==========
+    TEAM_BUILD_QUERY = "team_build_query"      # 队伍构建
+    PVP_META_QUERY = "pvp_meta_query"         # PvP Meta分析
+    BATTLE_SIM_QUERY = "battle_sim_query"     # 对战模拟
+
     def __init__(self, wiki: LLMWiki):
         self.wiki = wiki
+
+        # 策略模块延迟加载
+        self._team_builder = None
+        self._pvp_meta = None
+        self._battle_engine = None
 
     def parse_and_execute(self, query: str) -> Tuple[str, Dict[str, Any]]:
         """解析用户查询并执行对应的结构化查询
@@ -367,6 +385,111 @@ class QueryIntentParser:
                 if not intent:
                     intent = self.STAGE_QUERY
 
+        # ========== 17.5 属性克制查询 ==========
+        if any(kw in query for kw in ["克制什么", "克制哪些", "克什么", "克制什么属性", "打什么好打", "克制的属性"]):
+            matched_attr = self._match_attribute(query)
+            if matched_attr:
+                # 使用硬编码属性克制表（与KG中的attribute_counters一致）
+                attribute_counters = {
+                    "普通": [], "草": ["水", "地"], "火": ["草", "冰", "虫", "机械"],
+                    "水": ["火", "地"], "电": ["水", "翼"], "冰": ["草", "地", "翼", "龙"],
+                    "地": ["火", "电", "毒", "机械"], "幻": ["恶", "幽"], "恶": ["幻", "幽"],
+                    "幽": ["幻", "恶"], "龙": ["龙"], "武": ["普通", "冰", "机械"],
+                    "虫": ["草", "幻", "恶"], "萌": ["武"], "翼": ["草", "虫", "武"],
+                    "毒": ["草", "萌"], "机械": ["冰", "萌"], "光": ["恶", "幽", "毒"],
+                }
+                for attr in matched_attr:
+                    counters = attribute_counters.get(attr, [])
+                    results[f"type_advantage_{attr}"] = {"attribute": attr, "counters": counters}
+                intent = self.TYPE_ADVANTAGE_QUERY
+
+        # ========== 17.6 属性弱点查询 ==========
+        if any(kw in query for kw in ["被什么克制", "怕什么", "弱点", "怕什么属性", "打什么不好打"]):
+            matched_attr = self._match_attribute(query)
+            if matched_attr:
+                attribute_counters = {
+                    "普通": [], "草": ["水", "地"], "火": ["草", "冰", "虫", "机械"],
+                    "水": ["火", "地"], "电": ["水", "翼"], "冰": ["草", "地", "翼", "龙"],
+                    "地": ["火", "电", "毒", "机械"], "幻": ["恶", "幽"], "恶": ["幻", "幽"],
+                    "幽": ["幻", "恶"], "龙": ["龙"], "武": ["普通", "冰", "机械"],
+                    "虫": ["草", "幻", "恶"], "萌": ["武"], "翼": ["草", "虫", "武"],
+                    "毒": ["草", "萌"], "机械": ["冰", "萌"], "光": ["恶", "幽", "毒"],
+                }
+                # 反向查找：哪些属性克制我
+                countered_by = []
+                for atk_attr, targets in attribute_counters.items():
+                    for attr in matched_attr:
+                        if attr in targets:
+                            countered_by.append(atk_attr)
+                for attr in matched_attr:
+                    results[f"type_weakness_{attr}"] = {"attribute": attr, "countered_by": list(set(countered_by))}
+                intent = self.TYPE_WEAKNESS_QUERY
+
+        # ========== 17.7 果实吸引精灵查询 ==========
+        if any(kw in query for kw in ["吸引", "吸引什么", "吸引哪个", "什么果实吸引", "哪个果实吸引"]):
+            # 模式1: "喵喵果实吸引什么精灵" -> 从果实名推断精灵
+            for fruit_name in self.wiki.fruit_index.keys():
+                if fruit_name in query:
+                    # 去掉"果实"后缀，查找匹配的精灵
+                    inferred_pokemon = fruit_name.replace("果实", "")
+                    if inferred_pokemon in self.wiki.pokemon_index:
+                        results[f"fruit_attract_{fruit_name}"] = {
+                            "fruit": fruit_name,
+                            "attracts": [inferred_pokemon],
+                            "pokemon_detail": self.wiki.get_pokemon(inferred_pokemon),
+                        }
+                        intent = self.FRUIT_ATTRACT_QUERY
+                        break
+
+            # 模式2: "什么果实吸引迪莫" -> 从精灵名反查果实
+            matched_pokemon = self._match_pokemon(query)
+            if matched_pokemon:
+                for pname in matched_pokemon:
+                    attracting_fruits = []
+                    for fruit_name in self.wiki.fruit_index.keys():
+                        inferred = fruit_name.replace("果实", "")
+                        if inferred == pname:
+                            attracting_fruits.append(fruit_name)
+                    if attracting_fruits:
+                        results[f"pokemon_attracted_{pname}"] = {
+                            "pokemon": pname,
+                            "attracting_fruits": attracting_fruits,
+                        }
+                        intent = self.FRUIT_ATTRACT_QUERY
+
+        # ========== 17.8 道具来源查询 ==========
+        if any(kw in query for kw in ["道具来源", "从哪里获得"]) or ("获得" in query and "道具" in query):
+            matched_item = self._match_item(query)
+            if matched_item:
+                for name in matched_item:
+                    item = self.wiki.item_index.get(name)
+                    if item:
+                        results[f"item_source_{name}"] = {"name": name, "source": item.get("source", "未知")}
+                if not intent:
+                    intent = self.ITEM_SOURCE_QUERY
+
+        # ========== 17.9 家具来源查询 ==========
+        if any(kw in query for kw in ["家具来源"]) or ("获得" in query and "家具" in query):
+            matched_furniture = self._match_furniture(query)
+            if matched_furniture:
+                for name in matched_furniture:
+                    furniture = self.wiki.furniture_index.get(name)
+                    if furniture:
+                        results[f"furniture_source_{name}"] = {"name": name, "source": furniture.get("source", "未知")}
+                if not intent:
+                    intent = self.FURNITURE_SOURCE_QUERY
+
+        # ========== 17.10 果实来源查询 ==========
+        if any(kw in query for kw in ["果实来源"]) or ("获得" in query and "果实" in query):
+            matched_fruit = self._match_fruit(query)
+            if matched_fruit:
+                for name in matched_fruit:
+                    fruit = self.wiki.fruit_index.get(name)
+                    if fruit:
+                        results[f"fruit_source_{name}"] = {"name": name, "source": fruit.get("source", "未知")}
+                if not intent:
+                    intent = self.FRUIT_SOURCE_QUERY
+
         # ========== 18. 全局统计 ==========
         if any(kw in query for kw in ["统计", "概况", "总数", "多少种", "所有属性", "多少个", "一共有"]):
             print(f"[意图解析器] 模式匹配: 全局统计")
@@ -388,6 +511,89 @@ class QueryIntentParser:
                         }
                         intent = self.FUZZY_SEARCH
 
+        # ========== 20. 队伍构建查询 ==========
+        if any(kw in query for kw in ["组队", "配队", "队伍", "帮我组", "帮我配", "阵容", "组建"]):
+            # 模式1: "帮我组一个火系队伍"
+            for attr_name in self.wiki.attribute_index.keys():
+                if attr_name in query:
+                    print(f"[意图解析器] 模式匹配: 队伍构建(属性) -> {attr_name}")
+                    tb = self._get_team_builder()
+                    result = tb.build_by_attribute(attr_name, team_size=5)
+                    results = {"team_build": result}
+                    intent = self.TEAM_BUILD_QUERY
+                    break
+
+            # 模式2: "以迪莫为核心组队"
+            matched_pokemon = self._match_pokemon(query)
+            if matched_pokemon:
+                print(f"[意图解析器] 模式匹配: 队伍构建(精灵) -> {matched_pokemon[0]}")
+                tb = self._get_team_builder()
+                result = tb.build_by_pokemon(matched_pokemon[0], team_size=5)
+                results = {"team_build": result}
+                intent = self.TEAM_BUILD_QUERY
+
+            # 模式3: "分析队伍(迪莫,火花,水蓝蓝)"
+            if "分析队伍" in query or "队伍分析" in query:
+                matched_pokemon = self._match_pokemon(query)
+                if len(matched_pokemon) >= 2:
+                    print(f"[意图解析器] 模式匹配: 队伍分析 -> {matched_pokemon[:6]}")
+                    tb = self._get_team_builder()
+                    result = tb.analyze_type_coverage(matched_pokemon[:6])
+                    results = {"team_analysis": result}
+                    intent = self.TEAM_BUILD_QUERY
+
+        # ========== 21. PvP Meta 查询 ==========
+        if any(kw in query for kw in ["meta", "环境", "tier", "分级", "梯度", "排名榜", "最强精灵", "top"]) or ("pvp" in query.lower()):
+            meta = self._get_pvp_meta()
+
+            # "环境总览" 或 "meta环境"
+            if any(kw in query for kw in ["总览", "概况", "环境"]):
+                print(f"[意图解析器] 模式匹配: PvP Meta -> 环境总览")
+                results = {"meta_overview": meta.get_meta_overview()}
+                intent = self.PVP_META_QUERY
+
+            # "tier分级" 或 "梯度排行"
+            elif any(kw in query for kw in ["tier", "分级", "梯度", "排行", "排名"]):
+                print(f"[意图解析器] 模式匹配: PvP Meta -> Tier分级")
+                results = {"tier_list": meta.get_tier_list()}
+                intent = self.PVP_META_QUERY
+
+            # "最强精灵" 或 "top"
+            elif any(kw in query for kw in ["最强", "top", "最厉害"]):
+                print(f"[意图解析器] 模式匹配: PvP Meta -> Top精灵")
+                tier_list = meta.get_tier_list()
+                results = {"tier_list": tier_list, "top_highlight": "S"}
+                intent = self.PVP_META_QUERY
+
+            # "属性分布"
+            elif any(kw in query for kw in ["分布", "数量"]):
+                print(f"[意图解析器] 模式匹配: PvP Meta -> 属性分布")
+                results = {"type_distribution": meta.get_type_distribution()}
+                intent = self.PVP_META_QUERY
+
+        # ========== 22. 对战模拟查询 ==========
+        if any(kw in query for kw in ["对战", "单挑", "vs", "谁强", "谁厉害", "打不过", "伤害计算", "克制", "counter"]) or ("pk" in query.lower()):
+            be = self._get_battle_engine()
+
+            # 找查询中的两个精灵名
+            matched = self._match_pokemon(query)
+            if len(matched) >= 2:
+                # "迪莫和火花谁厉害" / "迪莫 vs 火花"
+                print(f"[意图解析器] 模式匹配: 对战对比 -> {matched[0]} vs {matched[1]}")
+                result = be.compare_pokemon(matched[0], matched[1])
+                results = {"battle_compare": result}
+                intent = self.BATTLE_SIM_QUERY
+            elif len(matched) == 1:
+                # 可能是 "谁能克制迪莫"
+                if any(kw in query for kw in ["克制", "counter", "针对"]):
+                    print(f"[意图解析器] 模式匹配: 对战Counter -> {matched[0]}")
+                    counters = be.get_best_counter(matched[0], 5)
+                    results = {"battle_counter": {
+                        "target": matched[0],
+                        "counters": counters,
+                    }}
+                    intent = self.BATTLE_SIM_QUERY
+
         # 如果没有任何意图匹配，返回帮助信息
         if not results:
             print(f"[意图解析器] 未匹配任何模式，返回帮助信息")
@@ -403,6 +609,16 @@ class QueryIntentParser:
                            "- 氧气循环特性的精灵\n"
                            "- 什么副本掉魔力果？\n"
                            "- 有什么稀有家具？\n"
+                           "- 火属性克制什么\n"
+                           "- 水系怕什么属性\n"
+                           "- 喵喵果实吸引什么精灵\n"
+                           "- 什么果实吸引迪莫\n"
+                           "- 帮我组火系队伍\n"
+                           "- 分析队伍(迪莫, 火花, 水蓝蓝)\n"
+                           "- meta环境总览\n"
+                           "- tier梯度排行\n"
+                           "- 迪莫和火花谁厉害\n"
+                           "- 谁能克制迪莫\n"
             }
             intent = "help"
         
@@ -508,3 +724,26 @@ class QueryIntentParser:
         if len(query) >= 2:
             return query
         return None
+
+    # ========== 策略模块延迟加载 ==========
+
+    def _get_team_builder(self):
+        """延迟加载队伍构建器"""
+        if self._team_builder is None:
+            from strategy.team_builder import TeamBuilder
+            self._team_builder = TeamBuilder()
+        return self._team_builder
+
+    def _get_pvp_meta(self):
+        """延迟加载PvP Meta分析器"""
+        if self._pvp_meta is None:
+            from strategy.pvp_meta import PvPMeta
+            self._pvp_meta = PvPMeta()
+        return self._pvp_meta
+
+    def _get_battle_engine(self):
+        """延迟加载对战引擎"""
+        if self._battle_engine is None:
+            from strategy.battle_engine import BattleEngine
+            self._battle_engine = BattleEngine()
+        return self._battle_engine

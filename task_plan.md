@@ -1,94 +1,87 @@
-# 任务计划：LLM Wiki - 洛克王国:世界
+# 任务计划：策略模块三连发
 
 ## 目标
-构建一个基于洛克王国:世界 BWIKI 数据的 LLM Wiki 知识问答系统，使用 dashscope + Qwen 系列模型，通过 RAG 方式回答用户关于游戏的问题。
+基于已完成的知识图谱，新增三个策略模块：队伍构建助手、PvP Meta分析、对战引擎，全部放入 `strategy/` 包。
 
 ## 当前阶段
-阶段 2
+全部完成
 
-## 技术选型
-| 组件 | 选型 | 说明 |
-|------|------|------|
-| LLM | dashscope qwen-plus | Qwen系列，性价比高 |
-| Embedding | dashscope text-embedding-v2 | 中文优化文本嵌入 |
-| 向量数据库 | ChromaDB | 轻量级，Python原生 |
-| 爬虫 | requests + BeautifulSoup4 | BWIKI无需JS渲染 |
-| UI | Gradio | 快速构建Web界面 |
+## 数据基础
+- 精灵: 371只, 18属性, BST 300~920(avg=505)
+- 技能: 469种, 4类型(物攻/魔攻/防御/状态), 18属性
+- 属性矩阵: 17种属性的克制/被克制（type_relations.json）
+- 种族值: stats字典{"生命":"120","速度":"92","物攻":"80","物防":"105","魔攻":"80","魔防":"105"}
+- 血统技能: 78种, 每个精灵有bloodline_skill字段(逗号分隔)
+- 特性: 174种, 每个精灵有trait/trait_desc
 
 ## 各阶段
 
-### 阶段 0：项目初始化
-- [x] 爬虫可行性测试
-- [x] 精灵页面数据结构分析
-- [x] 项目技术选型（dashscope + Qwen）
-- [x] 项目目录结构创建
-- [x] 配置文件（settings.py）
-- [x] 基础爬虫类（base_crawler.py）
-- [x] AGENTS.md 规范文件
+### 阶段 1：策略模块基础设施
+- [x] 创建 `strategy/__init__.py` 包
+- [x] 创建 `strategy/type_chart.py` 属性克制矩阵工具（统一入口）
+- [x] 创建 `strategy/stats_utils.py` 种族值解析工具
 - **状态：** complete
 
-### 阶段 1：爬虫模块开发
-- [x] 精灵列表爬虫（PokemonListCrawler - 465个链接）
-- [x] 精灵详情爬虫（PokemonDetailCrawler - 属性/数值/技能）
-- [x] 存储为结构化 JSON 到 data/processed/
-- [x] 批量爬取脚本（scripts/run_crawl.py，支持 --limit --save-raw）
-- [x] API Key 改为使用系统环境变量
-- [ ] 全量爬取所有精灵数据
-- [ ] 补充提取 hp/attack/defense 数值（当前页面动态渲染，需进一步分析）
+### 阶段 2：队伍构建助手
+- [x] `strategy/team_builder.py` - TeamBuilder 类
+- **功能：**
+  - [x] `build_by_attribute(attr)` - 以属性为核心的队伍构建
+  - [x] `build_by_pokemon(name)` - 以某精灵为核心的队伍构建
+  - [x] `analyze_type_coverage(team)` - 队伍属性覆盖度分析
+  - [x] `suggest_roles(team)` - 自动角色分配（输出/坦克/辅助/高速）
+  - [x] `find_coverage_gaps(attr)` - 找出属性短板，推荐补盲精灵
+  - [x] `rate_pokemon_role(pokemon)` - 基于种族值评估角色适配度
 - **状态：** complete
 
-### 阶段 2：数据处理模块
-- [x] 数据清洗器（cleaner.py）- 技能去重、description ✦符号清理、空字段过滤
-- [x] 数据结构化（structurer.py）- 精灵概览文本 + 技能详情文档（已生成，保留）
-- [x] 数据校验器（validator.py）- 必填字段、stats完整性、属性合法性、stats统计报告
-- [x] 输出 rag_documents.json (155个文档: 3概览 + 152技能)
+### 阶段 3：PvP Meta 分析
+- [x] `strategy/pvp_meta.py` - PvPMeta 类
+- **功能：**
+  - [x] `get_tier_list()` - 基于BST的Tier分级（S/A/B/C/D）
+  - [x] `get_type_distribution()` - 各属性精灵数量和占比
+  - [x] `get_counter_matrix()` - 属性克制热力图
+  - [x] `get_top_counters()` - 找出最克制某精灵的counter精灵
+  - [x] `get_meta_overview()` - Meta环境总览
+  - [x] `get_pokemon_viability(name)` - 单精灵环境可行性评估
 - **状态：** complete
 
-### 阶段 3：LLM Wiki 结构化查询引擎
-- [x] 数据加载与索引（内存数据库）
-- [ ] 结构化查询接口（按属性、技能、数值等查询）
-- [ ] LLM 自然语言查询解析器
-- [ ] 问答管道（查询 → 返回答案）
-- **状态：** in_progress
+### 阶段 4：对战引擎
+- [x] `strategy/battle_engine.py` - BattleEngine 类
+- **功能：**
+  - [x] `calculate_damage(attacker, defender, skill)` - 伤害计算
+  - [x] `simulate_1v1(p1_name, p2_name)` - 1v1对战模拟（确定性）
+  - [x] `get_ko_turns(attacker, defender)` - 计算击杀所需回合数
+  - [x] `get_best_counter(target)` - 找出最佳counter精灵
+  - [x] `compare_pokemon(p1, p2)` - 两只精灵的详细对比
+- **状态：** complete
 
-### 阶段 4：RAG 问答
-- [ ] dashscope Qwen LLM 接入
-- [ ] RAG Pipeline
-- [ ] Prompt 模板
-- **状态：** pending
+### 阶段 5：接入意图解析器与对话引擎
+- [x] 更新 `llm/query_parser.py` 添加 TEAM_BUILD_QUERY, PVP_META_QUERY, BATTLE_SIM_QUERY 三个新意图
+- [x] 更新 `llm/chat_engine.py` 添加对应格式化方法
+- **状态：** complete
 
-### 阶段 5：用户界面
-- [ ] Gradio Web UI
-- [ ] 对话历史
-- [ ] 来源引用展示
-- **状态：** pending
+### 阶段 6：集成验证
+- [x] 运行所有模块验证
+- [x] 补充缺失方法
+- **状态：** complete
 
-### 阶段 6：集成测试与优化
-- [ ] 端到端测试
-- [ ] 检索质量评估
-- [ ] 性能优化
-- **状态：** pending
-
-## 关键问题
-1. DASHSCOPE_API_KEY 如何获取？（阿里云灵积平台 https://dashscope.aliyun.com）
-2. 是否需要爬取道具/技能/地图等其他类型数据？（当前阶段先聚焦精灵数据）
-3. 增量更新策略？（定期全量重爬 vs 监听Wiki变更）
-
-## 已做决策
+## 关键设计决策
 | 决策 | 理由 |
 |------|------|
-| dashscope + Qwen | 用户指定 |
-| text-embedding-v2 | dashscope 原生，中文优化 |
-| 先爬精灵数据 | 核心数据，量大，结构明确 |
-| 阶段0先建结构再细实现 | 确保架构清晰 |
+| 伤害公式用固定等级50 | 玩家对战场景等级标准化 |
+| 技能power=damage*20 | 原始damage是1-10,映射为20-200合理 |
+| 不考虑随机数 | 确定性分析更实用 |
+| 对战模拟用回合循环 | 先手杀则胜，简单清晰 |
+| 属性矩阵用type_relations.json | 统一数据源 |
+| strategy模块独立于KG | 可直接读JSON数据，不依赖KG加载 |
 
-## 遇到的错误
-| 错误 | 尝试次数 | 解决方案 |
-|------|---------|---------|
-| BeautifulSoup class_ 选择器不匹配 | 1 | 改用lambda匹配部分类名 |
-| 爬取到非精灵链接 | 2 | 添加关键词过滤+去重 |
+## 文件清单
+- [x] `strategy/__init__.py` - 包初始化
+- [x] `strategy/type_chart.py` - 属性克制矩阵（76行）
+- [x] `strategy/stats_utils.py` - 种族值工具（100行）
+- [x] `strategy/team_builder.py` - 队伍构建助手（~550行）
+- [x] `strategy/pvp_meta.py` - PvP Meta分析（~320行）
+- [x] `strategy/battle_engine.py` - 对战引擎（~514行）
 
-## 备注
-- 数据源：https://wiki.biligame.com/rocom/
-- 精灵数量：约465+只
-- 后续可扩展：技能图鉴、道具图鉴、地图等
+## 修改文件
+- [x] `llm/query_parser.py` - 新增3个意图类型 + 战斗/组队/Meta查询逻辑
+- [x] `llm/chat_engine.py` - 新增3个格式化分支 + system_prompt更新

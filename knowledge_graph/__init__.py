@@ -1,4 +1,4 @@
-"""知识图谱构建器 - 将精灵数据转为实体-关系图
+"""知识图谱构建器 - 将精灵/道具/副本/家具/果实数据转为实体-关系图
 
 实体类型:
   Pokemon       - 精灵
@@ -8,6 +8,14 @@
   SkillType     - 技能类型(物攻/魔攻/防御/状态)
   EvolutionStage - 进化阶段
   StatCategory  - 种族值类别(生命/物攻/魔攻/物防/魔防/速度)
+  Rarity        - 稀有度(统一实体)
+  ItemCategory  - 道具类别
+  Source        - 来源
+  Item          - 道具
+  Dungeon       - 副本
+  DropSource    - 副本掉落源
+  Furniture     - 家具
+  Fruit         - 果实
 
 关系类型:
   has_attribute    - 精灵 -> 属性
@@ -23,6 +31,14 @@
   has_stat         - 精灵 -> 种族值
   has_bloodline    - 精灵 -> 血脉技能
   shares_trait     - 精灵 -> 精灵(共享相同特性)
+  has_rarity       - 道具/家具/果实/掉落源 -> 稀有度
+  belongs_to_category - 道具 -> 道具类别
+  obtained_from    - 道具/家具/果实 -> 来源
+  drops            - 副本 -> 掉落源
+  is_item          - 掉落源 -> 道具
+  attracts         - 果实 -> 精灵(吸引关系)
+  super_effective_against - 属性 -> 克制的属性(来自type_relations)
+  resists          - 属性 -> 抵抗的属性(来自type_relations)
 """
 import json
 from typing import Dict, List, Any, Optional, Tuple
@@ -139,10 +155,12 @@ class KnowledgeGraph:
         }
 
 
-def build_knowledge_graph(pokemon_data: List[Dict]) -> KnowledgeGraph:
-    """从精灵数据构建知识图谱
+def build_knowledge_graph(pokemon_data: List[Dict], items_data=None, dungeons_data=None,
+                         fruits_data=None, furnitures_data=None, type_relations=None) -> KnowledgeGraph:
+    """从精灵/道具/副本/家具/果实数据构建知识图谱
 
-    实体类型: Pokemon, Skill, Attribute, Trait, EvolutionStage
+    实体类型: Pokemon, Skill, Attribute, Trait, EvolutionStage, StatCategory,
+              Rarity, ItemCategory, Source, Item, Dungeon, DropSource, Furniture, Fruit
     关系类型:
         has_attribute  - 精灵 -> 属性
         can_learn      - 精灵 -> 技能
@@ -153,6 +171,18 @@ def build_knowledge_graph(pokemon_data: List[Dict]) -> KnowledgeGraph:
         skill_attr     - 技能 -> 技能属性
         counters       - 属性 -> 克制的属性
         countered_by   - 属性 -> 被克制的属性
+        belongs_to_stage - 精灵 -> 进化阶段
+        has_stat       - 精灵 -> 种族值
+        has_bloodline  - 精灵 -> 血脉技能
+        shares_trait   - 精灵 -> 精灵(共享相同特性)
+        has_rarity     - 道具/家具/果实/掉落源 -> 稀有度
+        belongs_to_category - 道具 -> 道具类别
+        obtained_from  - 道具/家具/果实 -> 来源
+        drops          - 副本 -> 掉落源
+        is_item        - 掉落源 -> 道具
+        attracts       - 果实 -> 精灵(吸引关系)
+        super_effective_against - 属性 -> 克制的属性(来自type_relations)
+        resists        - 属性 -> 抵抗的属性(来自type_relations)
     """
     kg = KnowledgeGraph()
 
@@ -370,18 +400,345 @@ def build_knowledge_graph(pokemon_data: List[Dict]) -> KnowledgeGraph:
                 p2_id = f"pokemon:{poke_names[j]}"
                 kg.add_relation(Relation(p1_id, "shares_trait", p2_id))
 
+    # ============================================================
+    # 6. 构建辅助实体: Rarity, ItemCategory, Source (B1-B3)
+    # ============================================================
+    all_non_pokemon_data = []
+    if items_data:
+        all_non_pokemon_data.append(("items", items_data))
+    if fruits_data:
+        all_non_pokemon_data.append(("fruits", fruits_data))
+    if furnitures_data:
+        all_non_pokemon_data.append(("furnitures", furnitures_data))
+
+    if all_non_pokemon_data:
+        # B1: Rarity 统一实体 (从 items/fruits/furnitures 中提取)
+        rarity_set = set()
+        for _, data_list in all_non_pokemon_data:
+            if isinstance(data_list, list):
+                for entry in data_list:
+                    rarity = entry.get("rarity", "")
+                    if rarity:
+                        rarity_set.add(rarity)
+        for rarity in rarity_set:
+            rarity_id = f"rarity:{rarity}"
+            if rarity_id not in kg.entities:
+                kg.add_entity(Entity(id=rarity_id, type="Rarity", properties={"name": rarity}))
+        print(f"[KG] 构建 Rarity 实体: {len(rarity_set)} 个")
+
+        # B2: ItemCategory 实体 (从 items 的 main_category 提取)
+        if items_data:
+            category_set = set()
+            for entry in items_data:
+                cat = entry.get("main_category", "")
+                if cat:
+                    category_set.add(cat)
+            for cat in category_set:
+                cat_id = f"item_category:{cat}"
+                if cat_id not in kg.entities:
+                    kg.add_entity(Entity(id=cat_id, type="ItemCategory", properties={"name": cat}))
+            print(f"[KG] 构建 ItemCategory 实体: {len(category_set)} 个")
+
+        # B3: Source 实体 (从 items/fruits/furnitures 的 source 提取)
+        source_set = set()
+        for _, data_list in all_non_pokemon_data:
+            if isinstance(data_list, list):
+                for entry in data_list:
+                    src = entry.get("source", "")
+                    if src:
+                        source_set.add(src)
+        for src in source_set:
+            src_id = f"source:{src}"
+            if src_id not in kg.entities:
+                kg.add_entity(Entity(id=src_id, type="Source", properties={"name": src}))
+        print(f"[KG] 构建 Source 实体: {len(source_set)} 个")
+
+    # ============================================================
+    # B4: Item 实体 (道具)
+    # ============================================================
+    if items_data:
+        item_count = 0
+        for entry in items_data:
+            name = entry.get("name", "")
+            if not name:
+                continue
+            item_id = f"item:{name}"
+            kg.add_entity(Entity(
+                id=item_id,
+                type="Item",
+                properties={
+                    "name": name,
+                    "rarity": entry.get("rarity", ""),
+                    "main_category": entry.get("main_category", ""),
+                    "sub_category": entry.get("sub_category", ""),
+                    "usage": entry.get("usage", ""),
+                    "description": entry.get("description", ""),
+                    "source": entry.get("source", ""),
+                    "icon": entry.get("icon", ""),
+                    "version": entry.get("version", ""),
+                    "url": entry.get("url", ""),
+                }
+            ))
+            item_count += 1
+
+            # 关系: has_rarity
+            rarity = entry.get("rarity", "")
+            if rarity:
+                kg.add_relation(Relation(item_id, "has_rarity", f"rarity:{rarity}"))
+
+            # 关系: belongs_to_category
+            cat = entry.get("main_category", "")
+            if cat:
+                kg.add_relation(Relation(item_id, "belongs_to_category", f"item_category:{cat}"))
+
+            # 关系: obtained_from
+            src = entry.get("source", "")
+            if src:
+                kg.add_relation(Relation(item_id, "obtained_from", f"source:{src}"))
+        print(f"[KG] 构建 Item 实体: {item_count} 个")
+
+    # ============================================================
+    # B5-B6: Dungeon 实体 + DropSource 实体
+    # ============================================================
+    if dungeons_data:
+        dungeons_list = dungeons_data.get("dungeons", []) if isinstance(dungeons_data, dict) else []
+        dungeon_count = 0
+        dropsource_count = 0
+        for dungeon in dungeons_list:
+            dname = dungeon.get("name", "")
+            if not dname:
+                continue
+            dungeon_id = f"dungeon:{dname}"
+            kg.add_entity(Entity(
+                id=dungeon_id,
+                type="Dungeon",
+                properties={
+                    "name": dname,
+                    "description": dungeon.get("description", ""),
+                    "stages_info": dungeon.get("stages_info", ""),
+                    "total_stages": dungeon.get("total_stages", 0),
+                    "completed_stages": dungeon.get("completed_stages", 0),
+                }
+            ))
+            dungeon_count += 1
+
+            # B6: 为每个掉落条目构建 DropSource 实体
+            for drop in dungeon.get("drops", []):
+                drop_item_name = drop.get("name", "")
+                if not drop_item_name:
+                    continue
+                drop_id = f"dropsource:{dname}:{drop_item_name}"
+                kg.add_entity(Entity(
+                    id=drop_id,
+                    type="DropSource",
+                    properties={
+                        "dungeon_name": dname,
+                        "item_name": drop_item_name,
+                        "quantity": drop.get("quantity", 0),
+                        "rarity": drop.get("rarity", ""),
+                        "icon": drop.get("icon", ""),
+                    }
+                ))
+                dropsource_count += 1
+
+                # 关系: Dungeon --drops--> DropSource
+                kg.add_relation(Relation(dungeon_id, "drops", drop_id))
+
+                # 关系: DropSource --is_item--> item:{item_name} (如果Item实体存在)
+                item_ref_id = f"item:{drop_item_name}"
+                if item_ref_id in kg.entities:
+                    kg.add_relation(Relation(drop_id, "is_item", item_ref_id))
+
+                # 关系: DropSource --has_rarity--> rarity:{rarity} (如果rarity实体存在)
+                drop_rarity = drop.get("rarity", "")
+                if drop_rarity:
+                    drop_rarity_id = f"rarity:{drop_rarity}"
+                    if drop_rarity_id in kg.entities:
+                        kg.add_relation(Relation(drop_id, "has_rarity", drop_rarity_id))
+        print(f"[KG] 构建 Dungeon 实体: {dungeon_count} 个")
+        print(f"[KG] 构建 DropSource 实体: {dropsource_count} 个")
+
+    # ============================================================
+    # B7: Furniture 实体 (家具)
+    # ============================================================
+    if furnitures_data:
+        furn_count = 0
+        for entry in furnitures_data:
+            name = entry.get("name", "")
+            if not name:
+                continue
+            furn_id = f"furniture:{name}"
+            kg.add_entity(Entity(
+                id=furn_id,
+                type="Furniture",
+                properties={
+                    "name": name,
+                    "rarity": entry.get("rarity", ""),
+                    "main_category": entry.get("main_category", ""),
+                    "sub_category": entry.get("sub_category", ""),
+                    "usage": entry.get("usage", ""),
+                    "description": entry.get("description", ""),
+                    "source": entry.get("source", ""),
+                    "icon": entry.get("icon", ""),
+                    "version": entry.get("version", ""),
+                    "url": entry.get("url", ""),
+                }
+            ))
+            furn_count += 1
+
+            # 关系: has_rarity
+            rarity = entry.get("rarity", "")
+            if rarity:
+                kg.add_relation(Relation(furn_id, "has_rarity", f"rarity:{rarity}"))
+
+            # 关系: obtained_from
+            src = entry.get("source", "")
+            if src:
+                kg.add_relation(Relation(furn_id, "obtained_from", f"source:{src}"))
+        print(f"[KG] 构建 Furniture 实体: {furn_count} 个")
+
+    # ============================================================
+    # B8: Fruit 实体 (果实) - 含 attracts 关系
+    # ============================================================
+    if fruits_data:
+        fruit_count = 0
+        attracts_count = 0
+        for entry in fruits_data:
+            name = entry.get("name", "")
+            if not name:
+                continue
+            fruit_id = f"fruit:{name}"
+            kg.add_entity(Entity(
+                id=fruit_id,
+                type="Fruit",
+                properties={
+                    "name": name,
+                    "rarity": entry.get("rarity", ""),
+                    "main_category": entry.get("main_category", ""),
+                    "sub_category": entry.get("sub_category", ""),
+                    "usage": entry.get("usage", ""),
+                    "description": entry.get("description", ""),
+                    "source": entry.get("source", ""),
+                    "icon": entry.get("icon", ""),
+                    "version": entry.get("version", ""),
+                    "url": entry.get("url", ""),
+                }
+            ))
+            fruit_count += 1
+
+            # 关系: has_rarity
+            rarity = entry.get("rarity", "")
+            if rarity:
+                kg.add_relation(Relation(fruit_id, "has_rarity", f"rarity:{rarity}"))
+
+            # 关系: obtained_from
+            src = entry.get("source", "")
+            if src:
+                kg.add_relation(Relation(fruit_id, "obtained_from", f"source:{src}"))
+
+            # 关系: attracts - 从果实名称推断精灵
+            # 规则: 去掉"果实"后缀，在已有Pokemon实体中查找匹配
+            inferred_pokemon_name = name.replace("果实", "")
+            pokemon_id = f"pokemon:{inferred_pokemon_name}"
+            if pokemon_id in kg.entities:
+                kg.add_relation(Relation(fruit_id, "attracts", pokemon_id))
+                attracts_count += 1
+        print(f"[KG] 构建 Fruit 实体: {fruit_count} 个 (吸引关系: {attracts_count} 条)")
+
+    # ============================================================
+    # B9: 属性克制矩阵 (从 type_relations 加载，补充 super_effective_against / resists)
+    # 保留原有硬编码 attribute_counters 的 counters/countered_by 关系不变
+    # ============================================================
+    if type_relations:
+        super_eff_count = 0
+        resists_count = 0
+        for type_entry in type_relations:
+            attr_name = type_entry.get("name_cn", "")
+            if not attr_name:
+                continue
+            attr_id = f"attribute:{attr_name}"
+            # 确保 Attribute 实体存在
+            if attr_id not in kg.entities:
+                kg.add_entity(Entity(id=attr_id, type="Attribute", properties={"name": attr_name}))
+
+            # super_effective_against: attr 克制 target
+            for target_name in type_entry.get("super_effective", []):
+                target_id = f"attribute:{target_name}"
+                if target_id not in kg.entities:
+                    kg.add_entity(Entity(id=target_id, type="Attribute", properties={"name": target_name}))
+                kg.add_relation(Relation(attr_id, "super_effective_against", target_id))
+                super_eff_count += 1
+
+            # resists: target 抵抗 attr (对应 not_very_effective)
+            # 防御方(target) --resists--> 攻击方(attr)
+            for target_name in type_entry.get("not_very_effective", []):
+                target_id = f"attribute:{target_name}"
+                if target_id not in kg.entities:
+                    kg.add_entity(Entity(id=target_id, type="Attribute", properties={"name": target_name}))
+                kg.add_relation(Relation(target_id, "resists", attr_id))
+                resists_count += 1
+        print(f"[KG] 构建属性克制矩阵: super_effective_against {super_eff_count} 条, resists {resists_count} 条")
+
     return kg
 
 
 def load_and_build_kg(data_dir: Optional[Path] = None) -> KnowledgeGraph:
-    """从文件加载数据并构建知识图谱"""
+    """从文件加载全部数据并构建知识图谱
+
+    加载数据文件: pokemon_all.json, items_all.json, dungeons_all.json,
+                  fruits_all.json, furnitures_all.json, type_relations.json
+    """
     if data_dir is None:
         data_dir = Path(__file__).parent.parent / "data"
-    file_path = data_dir / "processed" / "pokemon_all.json"
+    processed_dir = data_dir / "processed"
 
-    with open(file_path, "r", encoding="utf-8") as f:
+    # 加载精灵数据
+    with open(processed_dir / "pokemon_all.json", "r", encoding="utf-8") as f:
         pokemon_data = json.load(f)
 
-    kg = build_knowledge_graph(pokemon_data)
+    # 加载道具数据
+    items_data = None
+    items_path = processed_dir / "items_all.json"
+    if items_path.exists():
+        with open(items_path, "r", encoding="utf-8") as f:
+            items_data = json.load(f)
+            print(f"[KG] 加载道具数据: {len(items_data)} 条")
+
+    # 加载副本数据
+    dungeons_data = None
+    dungeons_path = processed_dir / "dungeons_all.json"
+    if dungeons_path.exists():
+        with open(dungeons_path, "r", encoding="utf-8") as f:
+            dungeons_data = json.load(f)
+            print(f"[KG] 加载副本数据: {len(dungeons_data.get('dungeons', []))} 个副本")
+
+    # 加载果实数据
+    fruits_data = None
+    fruits_path = processed_dir / "fruits_all.json"
+    if fruits_path.exists():
+        with open(fruits_path, "r", encoding="utf-8") as f:
+            fruits_data = json.load(f)
+            print(f"[KG] 加载果实数据: {len(fruits_data)} 条")
+
+    # 加载家具数据
+    furnitures_data = None
+    furnitures_path = processed_dir / "furnitures_all.json"
+    if furnitures_path.exists():
+        with open(furnitures_path, "r", encoding="utf-8") as f:
+            furnitures_data = json.load(f)
+            print(f"[KG] 加载家具数据: {len(furnitures_data)} 条")
+
+    # 加载属性克制关系
+    type_relations = None
+    type_rel_path = processed_dir / "type_relations.json"
+    if type_rel_path.exists():
+        with open(type_rel_path, "r", encoding="utf-8") as f:
+            type_relations = json.load(f)
+            print(f"[KG] 加载属性克制关系: {len(type_relations)} 种属性")
+
+    kg = build_knowledge_graph(
+        pokemon_data, items_data, dungeons_data,
+        fruits_data, furnitures_data, type_relations
+    )
     print(f"[KG] 构建完成: {kg.stats()}")
     return kg

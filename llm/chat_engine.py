@@ -49,6 +49,12 @@ class LLMWikiChatEngine:
 - 精灵果实详情/查询: 果实的稀有度、类型、获取方式
 - 服装详情/查询: 服装的稀有度、着装部位、获取方式
 - 道具详情/查询: 道具的稀有度、分类、获取方式
+- 属性克制: 某属性克制哪些属性，被哪些属性克制
+- 果实吸引: 什么果实吸引某精灵，某果实吸引什么精灵
+- 获取方式: 道具/家具/果实的获取来源
+- 队伍构建: 根据属性或精灵组建队伍，分析队伍覆盖度
+- Meta分析: 查看环境总览、Tier分级、属性分布
+- 对战模拟: 对比两只精灵，计算伤害，找Counter精灵
 """
 
     def _call_llm(self, messages: List[Dict]) -> str:
@@ -233,6 +239,53 @@ class LLMWikiChatEngine:
                 parts.append(f"着装部位【{data['position']}】的服装 ({data['count']} 个):")
                 parts.append(", ".join(data["clothing_names"]))
 
+        # ========== 属性克制格式化 ==========
+        elif intent == self.parser.TYPE_ADVANTAGE_QUERY:
+            for key, data in results.items():
+                attr = data.get("attribute", "")
+                counters = data.get("counters", [])
+                if counters:
+                    parts.append(f"【{attr}系】克制以下属性: {', '.join(counters)}")
+                else:
+                    parts.append(f"【{attr}系】不克制任何属性")
+
+        elif intent == self.parser.TYPE_WEAKNESS_QUERY:
+            for key, data in results.items():
+                attr = data.get("attribute", "")
+                countered_by = data.get("countered_by", [])
+                if countered_by:
+                    parts.append(f"【{attr}系】被以下属性克制: {', '.join(countered_by)}")
+                else:
+                    parts.append(f"【{attr}系】没有被任何属性克制")
+
+        # ========== 果实吸引格式化 ==========
+        elif intent == self.parser.FRUIT_ATTRACT_QUERY:
+            for key, data in results.items():
+                if "fruit" in data:
+                    fruit = data.get("fruit", "")
+                    attracts = data.get("attracts", [])
+                    poke_detail = data.get("pokemon_detail")
+                    parts.append(f"【{fruit}】吸引的精灵: {', '.join(attracts)}")
+                    if poke_detail:
+                        parts.append(self.wiki.format_pokemon(poke_detail))
+                elif "pokemon" in data:
+                    pokemon = data.get("pokemon", "")
+                    fruits = data.get("attracting_fruits", [])
+                    parts.append(f"吸引【{pokemon}】的果实: {', '.join(fruits)}")
+
+        # ========== 来源查询格式化 ==========
+        elif intent == self.parser.ITEM_SOURCE_QUERY:
+            for key, data in results.items():
+                parts.append(f"道具【{data.get('name', '')}】获取方式: {data.get('source', '未知')}")
+
+        elif intent == self.parser.FURNITURE_SOURCE_QUERY:
+            for key, data in results.items():
+                parts.append(f"家具【{data.get('name', '')}】获取方式: {data.get('source', '未知')}")
+
+        elif intent == self.parser.FRUIT_SOURCE_QUERY:
+            for key, data in results.items():
+                parts.append(f"精灵果实【{data.get('name', '')}】获取方式: {data.get('source', '未知')}")
+
         # ========== 道具相关格式化 ==========
         elif intent == self.parser.ITEM_DETAIL:
             for key, item in results.items():
@@ -267,6 +320,90 @@ class LLMWikiChatEngine:
             matches = search_data.get("matches", [])
             parts.append(f"搜索 '{search_data.get('query', '')}' 找到 {len(matches)} 个精灵:")
             parts.append(", ".join(matches))
+
+        # ========== 队伍构建格式化 ==========
+        elif intent == self.parser.TEAM_BUILD_QUERY:
+            if "team_build" in results:
+                data = results["team_build"]
+                team = data.get("team", [])
+                analysis = data.get("analysis", {})
+                parts.append(f"=== {analysis.get('theme', '组队推荐')} ===\n")
+                for i, p in enumerate(team, 1):
+                    parts.append(
+                        f"{i}. {p['name']}({p['attribute']}系) BST={p['bst']} "
+                        f"角色: {p['role']} - {p['reason']}"
+                    )
+                parts.append(
+                    f"\n分析: 进攻覆盖 {analysis.get('coverage_offensive', 0)}/17, "
+                    f"防守覆盖 {analysis.get('coverage_defensive', 0)}/17, "
+                    f"覆盖度: {analysis.get('type_coverage_score', 'N/A')}"
+                )
+                weaknesses = analysis.get("weaknesses", [])
+                if weaknesses:
+                    parts.append(f"注意: 队伍共同弱点为 {', '.join(weaknesses)} 系")
+            elif "team_analysis" in results:
+                data = results["team_analysis"]
+                parts.append(
+                    f"队伍属性覆盖分析:\n"
+                    f"  进攻覆盖: {data.get('offensive_coverage', 0)}/18\n"
+                    f"  防御覆盖: {data.get('defensive_coverage', 0)}/18\n"
+                    f"  覆盖度评分: {data.get('offensive_score', 'N/A')}"
+                )
+
+        # ========== PvP Meta 格式化 ==========
+        elif intent == self.parser.PVP_META_QUERY:
+            if "meta_overview" in results:
+                ov = results["meta_overview"]
+                tier_dist = ov.get("tier_distribution", {})
+                parts.append(
+                    f"=== PvP Meta 环境总览 ===\n"
+                    f"精灵总数: {ov.get('total_pokemon', '?')} | 属性: {ov.get('total_attributes', '?')}\n"
+                    f"平均BST: {ov.get('avg_bst', '?')}\n"
+                    f"Tier分布: S={tier_dist.get('S',0)} A={tier_dist.get('A',0)} "
+                    f"B={tier_dist.get('B',0)} C={tier_dist.get('C',0)} D={tier_dist.get('D',0)}\n"
+                    f"速度王: {ov.get('speed_demon', '?')} | "
+                    f"最肉: {ov.get('bulkiest', '?')} | "
+                    f"最强输出: {ov.get('hardest_hitter', '?')}"
+                )
+            elif "tier_list" in results:
+                tier_list = results["tier_list"]
+                highlight = results.get("top_highlight", "")
+                for tier in ["S", "A", "B"]:
+                    mons = tier_list.get(tier, [])
+                    if mons:
+                        names = [f"{m['name']}({m['viability']})" for m in mons[:5]]
+                        parts.append(f"【{tier}级】{', '.join(names)}")
+            elif "type_distribution" in results:
+                dist = results["type_distribution"]
+                parts.append(f"最多属性: {dist.get('top_attribute', '?')}")
+                parts.append(f"最强属性: {dist.get('strongest_attribute', '?')}")
+
+        # ========== 对战模拟格式化 ==========
+        elif intent == self.parser.BATTLE_SIM_QUERY:
+            if "battle_compare" in results:
+                comp = results["battle_compare"]
+                p1 = comp.get("pokemon1", {})
+                p2 = comp.get("pokemon2", {})
+                parts.append(
+                    f"=== {p1.get('name','?')} vs {p2.get('name','?')} ===\n"
+                    f"{p1.get('name','?')}: {p1.get('attribute','?')}系 BST={p1.get('bst','?')}\n"
+                    f"{p2.get('name','?')}: {p2.get('attribute','?')}系 BST={p2.get('bst','?')}\n"
+                    f"属性关系: {comp.get('type_advantage', '?')}\n"
+                    f"对战胜者: {comp.get('who_wins', '?')}\n"
+                    f"综合评估: {comp.get('overall_better', '?')}更优"
+                )
+            elif "battle_counter" in results:
+                data = results["battle_counter"]
+                target = data.get("target", "?")
+                counters = data.get("counters", [])
+                parts.append(f"克制【{target}】的精灵 Top {len(counters)}:")
+                for i, c in enumerate(counters, 1):
+                    parts.append(
+                        f"  {i}. {c.get('name','?')}({c.get('attribute','?')}系) "
+                        f"克制系数={c.get('type_effectiveness','?')} "
+                        f"预估伤害={c.get('estimated_damage','?')} "
+                        f"{c.get('ko_turns','?')}回合击杀"
+                    )
 
         elif intent == self.parser.COMPOSITE_QUERY:
             parts.append(json.dumps(results, ensure_ascii=False, indent=2))

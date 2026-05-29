@@ -209,6 +209,227 @@ class KGQueryEngine:
                 continue
         return results
 
+    # ---------- 道具查询 ----------
+
+    def get_item(self, name: str) -> Optional[Dict]:
+        """查询单个道具"""
+        print(f"[KG引擎] 查询道具: {name}")
+        eid = f"item:{name}"
+        entity = self.kg.get_entity(eid)
+        if not entity:
+            print(f"[KG引擎] 未找到道具: {name}")
+            return None
+        return self._entity_to_dict(entity, include_relations=True)
+
+    def get_items_by_rarity(self, rarity: str) -> List[Dict]:
+        """按稀有度查询道具"""
+        print(f"[KG引擎] 按稀有度查询道具: {rarity}")
+        rarity_id = f"rarity:{rarity}"
+        results = []
+        for rel in self.kg._incoming.get(rarity_id, []):
+            if rel.relation == "has_rarity":
+                entity = self.kg.get_entity(rel.source_id, verbose=False)
+                if entity and entity.type == "Item":
+                    results.append(self._entity_to_dict(entity, include_relations=False))
+        print(f"[KG引擎] 找到 {len(results)} 个道具")
+        return results
+
+    def get_items_by_category(self, category: str) -> List[Dict]:
+        """按类别查询道具"""
+        print(f"[KG引擎] 按类别查询道具: {category}")
+        cat_id = f"item_category:{category}"
+        results = []
+        for rel in self.kg._incoming.get(cat_id, []):
+            if rel.relation == "belongs_to_category":
+                entity = self.kg.get_entity(rel.source_id, verbose=False)
+                if entity and entity.type == "Item":
+                    results.append(self._entity_to_dict(entity, include_relations=False))
+        print(f"[KG引擎] 找到 {len(results)} 个道具")
+        return results
+
+    def get_items_by_source(self, source: str) -> List[Dict]:
+        """按来源查询道具"""
+        print(f"[KG引擎] 按来源查询道具: {source}")
+        src_id = f"source:{source}"
+        results = []
+        for rel in self.kg._incoming.get(src_id, []):
+            if rel.relation == "obtained_from":
+                entity = self.kg.get_entity(rel.source_id, verbose=False)
+                if entity and entity.type == "Item":
+                    results.append(self._entity_to_dict(entity, include_relations=False))
+        print(f"[KG引擎] 找到 {len(results)} 个道具")
+        return results
+
+    # ---------- 副本查询 ----------
+
+    def get_dungeon(self, name: str) -> Optional[Dict]:
+        """查询单个副本"""
+        print(f"[KG引擎] 查询副本: {name}")
+        eid = f"dungeon:{name}"
+        entity = self.kg.get_entity(eid)
+        if not entity:
+            print(f"[KG引擎] 未找到副本: {name}")
+            return None
+        return self._entity_to_dict(entity, include_relations=True)
+
+    def get_dungeon_drops(self, dungeon_name: str) -> List[Dict]:
+        """查询副本的掉落列表"""
+        print(f"[KG引擎] 查询副本掉落: {dungeon_name}")
+        eid = f"dungeon:{dungeon_name}"
+        drops = []
+        for rel in self.kg._outgoing.get(eid, []):
+            if rel.relation == "drops":
+                drop_entity = self.kg.get_entity(rel.target_id, verbose=False)
+                if drop_entity:
+                    drops.append(drop_entity.properties)
+        print(f"[KG引擎] 找到 {len(drops)} 个掉落物")
+        return drops
+
+    def get_item_drop_dungeons(self, item_name: str) -> List[str]:
+        """查询某道具在哪些副本掉落"""
+        print(f"[KG引擎] 查询道具掉落副本: {item_name}")
+        dungeons = set()
+        for entity_id in self.kg._by_type.get("DropSource", []):
+            entity = self.kg.get_entity(entity_id, verbose=False)
+            if entity and entity.properties.get("item_name") == item_name:
+                dungeons.add(entity.properties.get("dungeon_name", ""))
+        result = list(dungeons)
+        print(f"[KG引擎] 找到 {len(result)} 个副本")
+        return result
+
+    def get_all_dungeons(self) -> List[str]:
+        """返回所有副本名称列表"""
+        return [e.properties["name"] for e in self.kg.get_entities_by_type("Dungeon")]
+
+    # ---------- 家具查询 ----------
+
+    def get_furniture(self, name: str) -> Optional[Dict]:
+        """查询单个家具"""
+        print(f"[KG引擎] 查询家具: {name}")
+        eid = f"furniture:{name}"
+        entity = self.kg.get_entity(eid)
+        if not entity:
+            print(f"[KG引擎] 未找到家具: {name}")
+            return None
+        return self._entity_to_dict(entity, include_relations=True)
+
+    def get_furnitures_by_rarity(self, rarity: str) -> List[Dict]:
+        """按稀有度查询家具"""
+        print(f"[KG引擎] 按稀有度查询家具: {rarity}")
+        rarity_id = f"rarity:{rarity}"
+        results = []
+        for rel in self.kg._incoming.get(rarity_id, []):
+            if rel.relation == "has_rarity" and rel.source_id.startswith("furniture:"):
+                entity = self.kg.get_entity(rel.source_id, verbose=False)
+                if entity:
+                    results.append(self._entity_to_dict(entity, include_relations=False))
+        print(f"[KG引擎] 找到 {len(results)} 个家具")
+        return results
+
+    def get_furnitures_by_source(self, source: str) -> List[Dict]:
+        """按来源查询家具"""
+        print(f"[KG引擎] 按来源查询家具: {source}")
+        src_id = f"source:{source}"
+        results = []
+        for rel in self.kg._incoming.get(src_id, []):
+            if rel.relation == "obtained_from" and rel.source_id.startswith("furniture:"):
+                entity = self.kg.get_entity(rel.source_id, verbose=False)
+                if entity:
+                    results.append(self._entity_to_dict(entity, include_relations=False))
+        print(f"[KG引擎] 找到 {len(results)} 个家具")
+        return results
+
+    def get_all_furniture_names(self) -> List[str]:
+        """返回所有家具名称列表"""
+        return [e.properties["name"] for e in self.kg.get_entities_by_type("Furniture")]
+
+    # ---------- 果实查询 ----------
+
+    def get_fruit(self, name: str) -> Optional[Dict]:
+        """查询单个果实"""
+        print(f"[KG引擎] 查询果实: {name}")
+        eid = f"fruit:{name}"
+        entity = self.kg.get_entity(eid)
+        if not entity:
+            print(f"[KG引擎] 未找到果实: {name}")
+            return None
+        return self._entity_to_dict(entity, include_relations=True)
+
+    def get_fruits_by_rarity(self, rarity: str) -> List[Dict]:
+        """按稀有度查询果实"""
+        print(f"[KG引擎] 按稀有度查询果实: {rarity}")
+        rarity_id = f"rarity:{rarity}"
+        results = []
+        for rel in self.kg._incoming.get(rarity_id, []):
+            if rel.relation == "has_rarity" and rel.source_id.startswith("fruit:"):
+                entity = self.kg.get_entity(rel.source_id, verbose=False)
+                if entity:
+                    results.append(self._entity_to_dict(entity, include_relations=False))
+        print(f"[KG引擎] 找到 {len(results)} 个果实")
+        return results
+
+    def get_fruit_attracted_pokemon(self, fruit_name: str) -> List[Dict]:
+        """查询某果实吸引的精灵"""
+        print(f"[KG引擎] 查询果实吸引的精灵: {fruit_name}")
+        eid = f"fruit:{fruit_name}"
+        pokemon_list = []
+        for rel in self.kg._outgoing.get(eid, []):
+            if rel.relation == "attracts":
+                entity = self.kg.get_entity(rel.target_id, verbose=False)
+                if entity:
+                    pokemon_list.append(self._entity_to_dict(entity, include_relations=False))
+        print(f"[KG引擎] 找到 {len(pokemon_list)} 个精灵")
+        return pokemon_list
+
+    def get_pokemon_attracting_fruits(self, pokemon_name: str) -> List[Dict]:
+        """查询吸引某精灵的果实"""
+        print(f"[KG引擎] 查询吸引精灵的果实: {pokemon_name}")
+        eid = f"pokemon:{pokemon_name}"
+        fruits = []
+        for rel in self.kg._incoming.get(eid, []):
+            if rel.relation == "attracts":
+                entity = self.kg.get_entity(rel.source_id, verbose=False)
+                if entity:
+                    fruits.append(self._entity_to_dict(entity, include_relations=False))
+        print(f"[KG引擎] 找到 {len(fruits)} 个果实")
+        return fruits
+
+    # ---------- 属性克制（新） ----------
+
+    def get_type_advantages(self, attr_name: str) -> List[str]:
+        """查询某属性克制哪些属性（super_effective_against出边）"""
+        print(f"[KG引擎] 查询属性优势: {attr_name}")
+        attr_id = f"attribute:{attr_name}"
+        advantages = []
+        for rel in self.kg._outgoing.get(attr_id, []):
+            if rel.relation == "super_effective_against":
+                entity = self.kg.get_entity(rel.target_id, verbose=False)
+                if entity:
+                    advantages.append(entity.properties.get("name", ""))
+        print(f"[KG引擎] {attr_name} 克制: {advantages}")
+        return advantages
+
+    def get_type_weaknesses(self, attr_name: str) -> List[str]:
+        """查询某属性被哪些属性克制（super_effective_against入边 + resists入边）"""
+        print(f"[KG引擎] 查询属性劣势: {attr_name}")
+        attr_id = f"attribute:{attr_name}"
+        weaknesses = set()
+        # 被其他属性克制 (incoming super_effective_against)
+        for rel in self.kg._incoming.get(attr_id, []):
+            if rel.relation == "super_effective_against":
+                entity = self.kg.get_entity(rel.source_id, verbose=False)
+                if entity:
+                    weaknesses.add(entity.properties.get("name", ""))
+        # 被其他属性抵抗 (incoming resists) - 即自身攻击被抵抗
+        for rel in self.kg._incoming.get(attr_id, []):
+            if rel.relation == "resists":
+                entity = self.kg.get_entity(rel.source_id, verbose=False)
+                if entity:
+                    weaknesses.add(entity.properties.get("name", ""))
+        result = list(weaknesses)
+        print(f"[KG引擎] {attr_name} 被克制/抵抗于: {result}")
+        return result
+
     # ---------- 辅助方法 ----------
 
     def _entity_to_dict(self, entity: Entity, include_relations: bool = False) -> Dict:
@@ -283,11 +504,19 @@ class KGQueryEngine:
         pokemon_list = [e.properties["name"] for e in self.kg.get_entities_by_type("Pokemon")]
         attr_list = [e.properties["name"] for e in self.kg.get_entities_by_type("Attribute")]
         skill_list = [e.properties["name"] for e in self.kg.get_entities_by_type("Skill")]
+        item_list = [e.properties["name"] for e in self.kg.get_entities_by_type("Item")]
+        dungeon_list = [e.properties["name"] for e in self.kg.get_entities_by_type("Dungeon")]
+        furniture_list = [e.properties["name"] for e in self.kg.get_entities_by_type("Furniture")]
+        fruit_list = [e.properties["name"] for e in self.kg.get_entities_by_type("Fruit")]
 
         return f"""知识图谱概况:
 - 精灵数量: {len(pokemon_list)} 个
 - 属性数量: {len(attr_list)} 种 ({', '.join(attr_list)})
 - 技能数量: {len(skill_list)} 种
+- 道具数量: {len(item_list)} 个
+- 副本数量: {len(dungeon_list)} 个
+- 家具数量: {len(furniture_list)} 个
+- 果实数量: {len(fruit_list)} 个
 - 关系数量: {stats['relations']} 条
 - 精灵列表: {', '.join(pokemon_list[:30])}...
 - 可用查询:
@@ -296,7 +525,12 @@ class KGQueryEngine:
   find_counters_of_pokemon / pokemon_battle_advantage / 
   get_pokemon_by_trait / get_pokemon_by_stage / 
   get_pokemon_by_trait_and_attribute / get_pokemon_by_attribute_and_stage / 
-  get_pokemon_with_high_stats"""
+  get_pokemon_with_high_stats / 
+  get_item / get_items_by_rarity / get_items_by_category / get_items_by_source /
+  get_dungeon / get_dungeon_drops / get_item_drop_dungeons / get_all_dungeons /
+  get_furniture / get_furnitures_by_rarity / get_furnitures_by_source / get_all_furniture_names /
+  get_fruit / get_fruits_by_rarity / get_fruit_attracted_pokemon / get_pokemon_attracting_fruits /
+  get_type_advantages / get_type_weaknesses"""
 
 
 class LLMKGEngine:

@@ -1,57 +1,31 @@
 # 发现与决策
 
-## 需求
-- 构建 LLM Wiki 问答系统，基于洛克王国:世界 BWIKI
-- LLM 使用 dashscope Qwen 系列
-- 支持精灵、技能、道具等多维度知识问答
+## 本次任务发现
 
-## 研究发现
+### 数据源字段分析
+- items_all.json: 791条，字段 name/rarity/main_category/sub_category/usage/description/source/icon/version/url
+  - main_category: 咕噜球/材料/任务/重要 (5类)
+  - rarity: 蓝/紫/橙/绿 (4级)
+  - source: 自由文本（"炼金造物获得"、"家园获得"等）
+- dungeons_all.json: 16条，字段 name/description/stages_info/drops
+  - drops 数组含 name/quantity/rarity/icon
+- fruits_all.json: 152条，字段含 name/rarity/main_category/sub_category/usage/source/icon
+  - usage 字段含"放入眠枭庇护所后能吸引某种精灵过来栖息"
+  - 果实名称与精灵名称有对应关系（如"喵喵果实" -> 精灵"喵喵"）
+- furnitures_all.json: 195条，字段含 name/rarity/main_category/sub_category/usage/source/icon
+- clothings_all.json: 数据质量差，第一条为 opensearch_desc.php，有效数据不足，暂跳过
+- type_relations.json: 完整 18 属性克制矩阵，含 super_effective / not_very_effective
 
-### BWIKI 站点结构
-- URL格式：`https://wiki.biligame.com/rocom/<URL编码的页面名>`
-- 基于 MediaWiki，页面结构统一，静态HTML即可爬取
-
-### 精灵图鉴页面
-- URL: `https://wiki.biligame.com/rocom/%E7%B2%BE%E7%81%B5%E5%9B%BE%E9%89%B4`
-- 精灵数量: 465 个
-- 链接提取方式: 通过 `class*="rocom_prop_name"` 定位
-
-### 精灵详情页面结构
-- 属性: `rocom_sprite_temp_attributes_text`
-- 属性值: `<span id="hp|attack|defense|magic-attack|magic-defense|speed">`
-- 技能卡片: `rocom_sprite_skill_box`
-  - 技能名: `rocom_sprite_skillName`
-  - 威力: `rocom_sprite_skillDamage`
-  - 类型: `rocom_sprite_skillType`
-  - 描述: `rocom_sprite_skillContent`
-- 属性系别: 18种（普通/光/火/水/草/电/冰/地/幻/恶/幽/龙/武/虫/萌/翼/毒/机械）
-
-### dashscope API 调研
-- 文档: https://help.aliyun.com/zh/model-studio/
-- qwen-plus: 性价比之选，适合RAG场景
-- text-embedding-v2: 1024维向量，中文优化
-- 安装: `pip install dashscope`
-
-## 技术决策
+### 技术决策
 | 决策 | 理由 |
 |------|------|
-| Python 主语言 | 生态成熟 |
-| requests + BS4 | BWIKI无需JS渲染 |
-| JSON 中间格式 | LLM友好，易于版本控制 |
-| ChromaDB | 轻量级，Python原生 |
-| dashscope Qwen | 用户指定，中文能力强 |
-| 模块化架构 | 爬虫/处理/检索/RAG 四层分离 |
-
-## 遇到的问题
-| 问题 | 解决方案 |
-|------|---------|
-| class_="new_page_link" 无法直接匹配 | 用lambda匹配 class*="rocom_prop_name" |
-| 属性值提取不完整 | 需检查span id映射（hp/attack/defense/magic-attack/magic-defense/speed） |
+| Rarity 统一实体 | 跨类型查询"所有紫色物品" |
+| Source 文本原样 | 自由文本归一化留给 LLM |
+| 服装跳过 | 数据不完整 |
+| 保留原 counters 兼容 | 已有查询方法依赖，渐进式迁移 |
+| 果实-精灵名称匹配 | usage 文本描述"能吸引某种精灵"，结合果实名称推断 |
 
 ## 资源
-- BWIKI: https://wiki.biligame.com/rocom/
-- dashscope文档: https://help.aliyun.com/zh/model-studio/
-- ChromaDB文档: https://docs.trychroma.com/
-
----
-*每执行2次查看/浏览器/搜索操作后更新此文件*
+- 数据目录: data/processed/
+- KG 源码: knowledge_graph/__init__.py, knowledge_graph/kg_engine.py
+- LLM 层: llm/query_parser.py, llm/chat_engine.py
